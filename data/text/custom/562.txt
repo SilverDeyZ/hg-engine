@@ -1,0 +1,6 @@
+A Pokémon you get in a trade\ngrows quickly.\rBut if you don’t have the right Gym\nBadge, they may disobey you.
+I collect Pokémon.\nDo you have a Hoenn Zigzagoon?\rWant my Galarian Zigzagoon? {YESNO 0}
+Yay! I got a Hoenn Zigzagoon!\nThanks!
+That is not a Hoenn Zigzagoon.\fWhat a letdown...
+You don’t want to trade? Aww...
+How’s my Galarian Zigzagoon doing?

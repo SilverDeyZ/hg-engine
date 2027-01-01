@@ -1,0 +1,185 @@
+{
+  "baseline_sha256": "a16e55dbd87ff94f0e611fa8ada4ae708673049a151c6b902bbd6694efa81c75",
+  "areaRoute46": {
+    "map": 48,
+    "bank": 68,
+    "event": 45
+  },
+  "trainers": [
+    {
+      "id": 154,
+      "name": "Bailey",
+      "coords": [
+        628,
+        353
+      ],
+      "species": [
+        "GEODUDE",
+        "GEODUDE",
+        "GEODUDE",
+        "GEODUDE",
+        "GEODUDE"
+      ],
+      "before": [
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "after": [
+        14,
+        14,
+        15,
+        15,
+        16
+      ]
+    },
+    {
+      "id": 147,
+      "name": "Ted",
+      "coords": [
+        615,
+        344
+      ],
+      "species": [
+        "MANKEY"
+      ],
+      "before": [
+        17
+      ],
+      "after": [
+        16
+      ]
+    },
+    {
+      "id": 151,
+      "name": "Erin",
+      "coords": [
+        615,
+        348
+      ],
+      "species": [
+        "PONYTA",
+        "ODDISH"
+      ],
+      "before": [
+        17,
+        14
+      ],
+      "after": [
+        17,
+        15
+      ]
+    }
+  ],
+  "weights": [
+    40,
+    20,
+    20,
+    10,
+    10
+  ],
+  "fishing": {
+    "bank": 67,
+    "id": "ENCDATA_R45_ROUTE_45",
+    "name": "Route 45 \u2013 mountain river (southern bridge)",
+    "oldRod": [
+      [
+        10,
+        11,
+        "BARBOACH"
+      ],
+      [
+        11,
+        12,
+        "BASCULIN"
+      ],
+      [
+        10,
+        12,
+        "CORPHISH"
+      ],
+      [
+        11,
+        12,
+        "MARILL"
+      ],
+      [
+        12,
+        13,
+        "STUNFISK"
+      ]
+    ],
+    "goodRod": [
+      [
+        20,
+        20,
+        "BARBOACH"
+      ],
+      [
+        20,
+        20,
+        "BASCULIN"
+      ],
+      [
+        20,
+        20,
+        "STUNFISK"
+      ],
+      [
+        20,
+        20,
+        "CORPHISH"
+      ],
+      [
+        20,
+        20,
+        "TYMPOLE"
+      ]
+    ],
+    "superRod": [
+      [
+        40,
+        40,
+        "WHISCASH"
+      ],
+      [
+        40,
+        40,
+        "CRAWDAUNT"
+      ],
+      [
+        40,
+        40,
+        "AZUMARILL"
+      ],
+      [
+        40,
+        40,
+        "SEISMITOAD"
+      ],
+      [
+        40,
+        40,
+        "STUNFISK"
+      ]
+    ],
+    "nightFish": "POLIWAG",
+    "fishSwarm": "MAGIKARP",
+    "bridge": {
+      "map": 47,
+      "matrix": 0,
+      "model": 112,
+      "deck_x": [
+        653,
+        654
+      ],
+      "deck_z": [
+        338,
+        339,
+        340
+      ]
+    }
+  }
+}

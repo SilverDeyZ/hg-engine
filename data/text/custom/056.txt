@@ -1,0 +1,24 @@
+Elder: You have great talent.\nChoose a stone for your partner.\rBut strength alone is not a bond.\nListen to your Pokémon’s needs.\rPower without trust is fragile.\r
+{STRVAR_1 3, 0, 0}: ...\rThe Elder spoke of trust.\nI beat him without any of that.\rA bond won’t teach you how to win.\nI’ll find my own way to power.\rGo on. See if his lessons help you.\r
+{STRVAR_1 3, 0, 0} used\nan Escape Rope!
+Welcome to the summit.\nThe pillar bends with the wind.\rA Trainer must do the same.\nA single plan cannot win every fight.\rShow me how you adapt!\r
+You did not rely on strength alone.\nThat’s the lesson of this tower.\rFalkner will test your pace next.\nThink about who moves first.\rFor your partner, choose one stone.\r
+Use it with your partner in mind.\nA choice is part of your bond.
+I hope you learn and grow from\nyour journey.
+It’s a powerful painting of a\nBELLSPROUT.
+A Pokémon statue...\nIt looks very distinguished.
+Which stone speaks to you?
+Water Stone
+Thunder Stone
+Fire Stone
+Sun Stone
+Moon Stone
+Leaf Stone
+Ice Stone
+Shiny Stone
+More stones
+Previous stones
+Not now
+Take your time.\nReturn whenever you are ready.
+Your Bag is full.\nCome back when you have room.
+You already have this TM.

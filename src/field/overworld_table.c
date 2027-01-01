@@ -373,6 +373,12 @@ struct OVERWORLD_TAG gOWTagToFileNum[] = // skip down a bit to see the parts tha
         { .tag = 1047, .gfx = MON_OVERWORLD_GFX_START + SPECIES_MEGANIUM, .callback_params = OVERWORLD_SIZE_SMALL },
         { .tag = 1048, .gfx = MON_OVERWORLD_GFX_START + SPECIES_TYPHLOSION, .callback_params = OVERWORLD_SIZE_SMALL },
         { .tag = 1049, .gfx = MON_OVERWORLD_GFX_START + SPECIES_FERALIGATR, .callback_params = OVERWORLD_SIZE_SMALL },
+        { .tag = 1050, .gfx = MON_OVERWORLD_GFX_START + SPECIES_DEDENNE, .callback_params = OVERWORLD_SIZE_SMALL },
+        { .tag = 1051, .gfx = MON_OVERWORLD_GFX_START + SPECIES_EEVEE, .callback_params = OVERWORLD_SIZE_SMALL },
+        { .tag = 1112, .gfx = MON_OVERWORLD_GFX_START + SPECIES_BUNNELBY, .callback_params = OVERWORLD_SIZE_SMALL },
+        { .tag = 1113, .gfx = MON_OVERWORLD_GFX_START + SPECIES_LILLIPUP, .callback_params = OVERWORLD_SIZE_SMALL },
+        { .tag = 1114, .gfx = MON_OVERWORLD_GFX_START + SPECIES_AXEW, .callback_params = OVERWORLD_SIZE_SMALL },
+        { .tag = 1115, .gfx = MON_OVERWORLD_GFX_START + SPECIES_PHANPY, .callback_params = OVERWORLD_SIZE_SMALL },
 
         // pokémon follower specific overworlds start here... left off on gfx 1451 - galarian stunfisk which was inserted after all the others
 

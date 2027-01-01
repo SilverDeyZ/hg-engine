@@ -49,6 +49,37 @@ const u16 RockSmashItemTable[NUM_ROCK_SMASH_TABLES][MAX_ROCK_SMASH_ITEMS_PER_TAB
     },
 };
 
+// pkHG-Re R5: preserve the original Aurora Crystal quality slots and all
+// non-fossil items. Only fossil outcomes select from a regional pool.
+// Early Ruins: 7 traditional fossils (Kanto, Hoenn, Sinnoh).
+static const u16 sRuinsFossils[] = {
+    ITEM_HELIX_FOSSIL, ITEM_DOME_FOSSIL, ITEM_OLD_AMBER,
+    ITEM_ROOT_FOSSIL, ITEM_CLAW_FOSSIL, ITEM_SKULL_FOSSIL, ITEM_ARMOR_FOSSIL
+};
+
+// Cliff Cave: Unova, Kalos and all four Galar fragments. The restoration
+// NPCs accept every ordinary fossil and the four valid Galar combinations.
+static const u16 sCliffFossils[] = {
+    ITEM_COVER_FOSSIL, ITEM_PLUME_FOSSIL, ITEM_JAW_FOSSIL, ITEM_SAIL_FOSSIL,
+    ITEM_FOSSILIZED_BIRD, ITEM_FOSSILIZED_FISH,
+    ITEM_FOSSILIZED_DRAKE, ITEM_FOSSILIZED_DINO
+};
+
+static u16 DrawFossilFromPool(u32 tableIndex)
+{
+    u16 index;
+    if (tableIndex == ROCK_SMASH_TABLE_RUINS_OF_ALPH ||
+        tableIndex == ROCK_SMASH_TABLE_RUINS_FOSSIL_ONLY) {
+        // The RNG is a 16-bit value. Rejection of index 7 gives seven
+        // exactly equiprobable outcomes. No bias from taking modulo 7.
+        do {
+            index = gf_rand() & 7;
+        } while (index >= NELEMS(sRuinsFossils));
+        return sRuinsFossils[index];
+    }
+    return sCliffFossils[gf_rand() & 7];
+}
+
 // List of abilities that increase the odds (out of 100) to receive an item from a rock and their percentage increases.
 const RockSmashAbilityOdds RockSmashAbilityOddsTable[] = {
     { ABILITY_SUCTION_CUPS, 5 },
@@ -65,6 +96,10 @@ const RockSmashAbilityQuality RockSmashAbilityQualityTable[] = {
 
 u32 DetermineRockSmashItem(u32 tableIndex, u32 quality)
 {
+    if (tableIndex == ROCK_SMASH_TABLE_RUINS_FOSSIL_ONLY ||
+        tableIndex == ROCK_SMASH_TABLE_CLIFF_FOSSIL_ONLY) {
+        return DrawFossilFromPool(tableIndex);
+    }
     if (tableIndex >= NELEMS(RockSmashItemTable)) {
         return ITEM_NONE;
     }
@@ -96,6 +131,11 @@ u32 DetermineRockSmashItem(u32 tableIndex, u32 quality)
         quality = MAX_ROCK_SMASH_ITEMS_PER_TABLE - 1;
     }
 
+    // Keep every non-fossil slot, including all ability quality shifts.
+    if ((tableIndex == ROCK_SMASH_TABLE_RUINS_OF_ALPH && (quality == 2 || quality == 6)) ||
+        (tableIndex == ROCK_SMASH_TABLE_CLIFF_CAVE && (quality == 5 || quality == 6))) {
+        return DrawFossilFromPool(tableIndex);
+    }
     return RockSmashItemTable[tableIndex][quality];
 }
 
@@ -159,11 +199,32 @@ BOOL LONG_CALL CheckRockSmashItemDrop(FieldSystem *fieldSystem, RockSmashItemChe
         return FALSE;
     }
 
-    if (gf_rand() % 100 < odds) {
+    // Use the same original roll. On a previously empty outcome in the
+    // two fossil areas, reserve part of the remaining interval for fossils.
+    // Wild encounters precede this check (Ruins 20%, Cliff 30% base), so
+    // target about 20% fossil per physical smash, not per no-battle roll.
+    // Ruins: (6% native + 19% rescue) * 80% no-battle = 20%.
+    // Cliff: (5% native + 24% rescue) * 70% no-battle = 20.3%.
+    // Fixed rescue widths (clipped by the 0..99 roll) retain the benefit
+    // of item-odds abilities/follower bonuses instead of shrinking rescue
+    // faster than the original fossil share increases. Other maps and
+    // every original non-fossil interval are unchanged.
+    u16 roll = gf_rand() % 100;
+    if (roll < odds) {
         env->rockSmash = data;
         return TRUE;
     }
-    return FALSE;
+    if (data.table == ROCK_SMASH_TABLE_RUINS_OF_ALPH &&
+        roll < odds + 19) {
+        data.table = ROCK_SMASH_TABLE_RUINS_FOSSIL_ONLY;
+    } else if (data.table == ROCK_SMASH_TABLE_CLIFF_CAVE &&
+               roll < odds + 24) {
+        data.table = ROCK_SMASH_TABLE_CLIFF_FOSSIL_ONLY;
+    } else {
+        return FALSE;
+    }
+    env->rockSmash = data;
+    return TRUE;
 }
 
 // Exposing this lets us mess with the odds and total number of items in the rock smash tables.

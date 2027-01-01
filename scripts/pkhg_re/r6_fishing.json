@@ -1,0 +1,737 @@
+{
+  "weights": [
+    40,
+    20,
+    20,
+    10,
+    10
+  ],
+  "night": {
+    "oldRod": null,
+    "goodRod": 3,
+    "superRod": 1
+  },
+  "swarm": {
+    "oldRod": [
+      2
+    ],
+    "goodRod": [
+      0,
+      2,
+      3
+    ],
+    "superRod": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "areas": [
+    {
+      "bank": 0,
+      "id": "ENCDATA_T20_NEW_BARK_TOWN",
+      "name": "New Bark Town",
+      "oldRod": [
+        [
+          4,
+          5,
+          "MAGIKARP"
+        ],
+        [
+          5,
+          6,
+          "REMORAID"
+        ],
+        [
+          5,
+          7,
+          "TENTACOOL"
+        ],
+        [
+          6,
+          7,
+          "FINNEON"
+        ],
+        [
+          7,
+          8,
+          "CHINCHOU"
+        ]
+      ],
+      "goodRod": [
+        [
+          20,
+          20,
+          "REMORAID"
+        ],
+        [
+          20,
+          20,
+          "TENTACOOL"
+        ],
+        [
+          20,
+          20,
+          "CHINCHOU"
+        ],
+        [
+          20,
+          20,
+          "FINNEON"
+        ],
+        [
+          20,
+          20,
+          "HORSEA"
+        ]
+      ],
+      "superRod": [
+        [
+          40,
+          40,
+          "OCTILLERY"
+        ],
+        [
+          40,
+          40,
+          "LANTURN"
+        ],
+        [
+          40,
+          40,
+          "TENTACRUEL"
+        ],
+        [
+          40,
+          40,
+          "LUMINEON"
+        ],
+        [
+          40,
+          40,
+          "CLAMPERL"
+        ]
+      ],
+      "nightFish": "SHELLDER",
+      "fishSwarm": "MAGIKARP"
+    },
+    {
+      "bank": 2,
+      "id": "ENCDATA_T21_CHERRYGROVE_CITY",
+      "name": "Cherrygrove City",
+      "oldRod": [
+        [
+          4,
+          6,
+          "KRABBY"
+        ],
+        [
+          5,
+          6,
+          "FINNEON"
+        ],
+        [
+          5,
+          7,
+          "HORSEA"
+        ],
+        [
+          6,
+          8,
+          "SHELLDER"
+        ],
+        [
+          5,
+          7,
+          "TENTACOOL"
+        ]
+      ],
+      "goodRod": [
+        [
+          20,
+          20,
+          "KRABBY"
+        ],
+        [
+          20,
+          20,
+          "HORSEA"
+        ],
+        [
+          20,
+          20,
+          "CORSOLA"
+        ],
+        [
+          20,
+          20,
+          "SKRELP"
+        ],
+        [
+          20,
+          20,
+          "SHELLDER"
+        ]
+      ],
+      "superRod": [
+        [
+          40,
+          40,
+          "KINGLER"
+        ],
+        [
+          40,
+          40,
+          "SEADRA"
+        ],
+        [
+          40,
+          40,
+          "CLOYSTER"
+        ],
+        [
+          40,
+          40,
+          "STARMIE"
+        ],
+        [
+          40,
+          40,
+          "RELICANTH"
+        ]
+      ],
+      "nightFish": "STARYU",
+      "fishSwarm": "MAGIKARP"
+    },
+    {
+      "bank": 3,
+      "id": "ENCDATA_R30_ROUTE_30",
+      "name": "Route 30",
+      "oldRod": [
+        [
+          5,
+          6,
+          "POLIWAG"
+        ],
+        [
+          5,
+          7,
+          "GOLDEEN"
+        ],
+        [
+          5,
+          7,
+          "WOOPER"
+        ],
+        [
+          6,
+          7,
+          "SURSKIT"
+        ],
+        [
+          6,
+          8,
+          "TYMPOLE"
+        ]
+      ],
+      "goodRod": [
+        [
+          20,
+          20,
+          "GOLDEEN"
+        ],
+        [
+          20,
+          20,
+          "WOOPER"
+        ],
+        [
+          20,
+          20,
+          "TYMPOLE"
+        ],
+        [
+          20,
+          20,
+          "SURSKIT"
+        ],
+        [
+          20,
+          20,
+          "LOTAD"
+        ]
+      ],
+      "superRod": [
+        [
+          40,
+          40,
+          "POLIWHIRL"
+        ],
+        [
+          40,
+          40,
+          "SEAKING"
+        ],
+        [
+          40,
+          40,
+          "QUAGSIRE"
+        ],
+        [
+          40,
+          40,
+          "SEISMITOAD"
+        ],
+        [
+          40,
+          40,
+          "LUDICOLO"
+        ]
+      ],
+      "nightFish": "POLIWAG",
+      "fishSwarm": "MAGIKARP"
+    },
+    {
+      "bank": 4,
+      "id": "ENCDATA_R31_ROUTE_31",
+      "name": "Route 31",
+      "oldRod": [
+        [
+          6,
+          7,
+          "CORPHISH"
+        ],
+        [
+          6,
+          8,
+          "BARBOACH"
+        ],
+        [
+          5,
+          7,
+          "POLIWAG"
+        ],
+        [
+          6,
+          8,
+          "TYMPOLE"
+        ],
+        [
+          7,
+          8,
+          "BASCULIN"
+        ]
+      ],
+      "goodRod": [
+        [
+          20,
+          20,
+          "CORPHISH"
+        ],
+        [
+          20,
+          20,
+          "BARBOACH"
+        ],
+        [
+          20,
+          20,
+          "BASCULIN"
+        ],
+        [
+          20,
+          20,
+          "TYMPOLE"
+        ],
+        [
+          20,
+          20,
+          "CARVANHA"
+        ]
+      ],
+      "superRod": [
+        [
+          40,
+          40,
+          "CRAWDAUNT"
+        ],
+        [
+          40,
+          40,
+          "BASCULIN"
+        ],
+        [
+          40,
+          40,
+          "SEISMITOAD"
+        ],
+        [
+          40,
+          40,
+          "SHARPEDO"
+        ],
+        [
+          40,
+          40,
+          "POLIWRATH"
+        ]
+      ],
+      "nightFish": "POLIWAG",
+      "fishSwarm": "MAGIKARP"
+    },
+    {
+      "bank": 5,
+      "id": "ENCDATA_T22_VIOLET_CITY",
+      "name": "Violet City",
+      "oldRod": [
+        [
+          5,
+          6,
+          "MAGIKARP"
+        ],
+        [
+          6,
+          8,
+          "GOLDEEN"
+        ],
+        [
+          6,
+          8,
+          "PSYDUCK"
+        ],
+        [
+          6,
+          7,
+          "POLIWAG"
+        ],
+        [
+          6,
+          8,
+          "FEEBAS"
+        ]
+      ],
+      "goodRod": [
+        [
+          20,
+          20,
+          "GOLDEEN"
+        ],
+        [
+          20,
+          20,
+          "PSYDUCK"
+        ],
+        [
+          20,
+          20,
+          "FEEBAS"
+        ],
+        [
+          20,
+          20,
+          "LOTAD"
+        ],
+        [
+          20,
+          20,
+          "MARILL"
+        ]
+      ],
+      "superRod": [
+        [
+          40,
+          40,
+          "GOLDUCK"
+        ],
+        [
+          40,
+          40,
+          "SEAKING"
+        ],
+        [
+          40,
+          40,
+          "GYARADOS"
+        ],
+        [
+          40,
+          40,
+          "AZUMARILL"
+        ],
+        [
+          40,
+          40,
+          "MILOTIC"
+        ]
+      ],
+      "nightFish": "POLIWAG",
+      "fishSwarm": "WHISCASH"
+    },
+    {
+      "bank": 8,
+      "id": "ENCDATA_R32_ROUTE_32",
+      "name": "Route 32",
+      "oldRod": [
+        [
+          8,
+          10,
+          "TENTACOOL"
+        ],
+        [
+          8,
+          10,
+          "SHELLOS"
+        ],
+        [
+          9,
+          11,
+          "BUIZEL"
+        ],
+        [
+          10,
+          12,
+          "QWILFISH"
+        ],
+        [
+          9,
+          11,
+          "CHINCHOU"
+        ]
+      ],
+      "goodRod": [
+        [
+          20,
+          20,
+          "SHELLOS"
+        ],
+        [
+          20,
+          20,
+          "BUIZEL"
+        ],
+        [
+          20,
+          20,
+          "QWILFISH"
+        ],
+        [
+          20,
+          20,
+          "CHINCHOU"
+        ],
+        [
+          20,
+          20,
+          "CLAUNCHER"
+        ]
+      ],
+      "superRod": [
+        [
+          40,
+          40,
+          "TENTACRUEL"
+        ],
+        [
+          40,
+          40,
+          "FLOATZEL"
+        ],
+        [
+          40,
+          40,
+          "GASTRODON"
+        ],
+        [
+          40,
+          40,
+          "LANTURN"
+        ],
+        [
+          40,
+          40,
+          "CLAWITZER"
+        ]
+      ],
+      "nightFish": "TENTACOOL",
+      "fishSwarm": "QWILFISH"
+    },
+    {
+      "bank": 9,
+      "id": "ENCDATA_D24R0101_RUINS_OF_ALPH_OUTSIDE",
+      "name": "Ruins of Alph (outside)",
+      "oldRod": [
+        [
+          6,
+          8,
+          "WOOPER"
+        ],
+        [
+          6,
+          8,
+          "BARBOACH"
+        ],
+        [
+          6,
+          8,
+          "CORPHISH"
+        ],
+        [
+          5,
+          7,
+          "MAGIKARP"
+        ],
+        [
+          7,
+          8,
+          "FEEBAS"
+        ]
+      ],
+      "goodRod": [
+        [
+          20,
+          20,
+          "WOOPER"
+        ],
+        [
+          20,
+          20,
+          "BARBOACH"
+        ],
+        [
+          20,
+          20,
+          "CORPHISH"
+        ],
+        [
+          20,
+          20,
+          "SURSKIT"
+        ],
+        [
+          20,
+          20,
+          "FEEBAS"
+        ]
+      ],
+      "superRod": [
+        [
+          40,
+          40,
+          "QUAGSIRE"
+        ],
+        [
+          40,
+          40,
+          "CRAWDAUNT"
+        ],
+        [
+          40,
+          40,
+          "GYARADOS"
+        ],
+        [
+          40,
+          40,
+          "MASQUERAIN"
+        ],
+        [
+          40,
+          40,
+          "POLITOED"
+        ]
+      ],
+      "nightFish": "POLIWAG",
+      "fishSwarm": "MAGIKARP"
+    },
+    {
+      "bank": 69,
+      "id": "ENCDATA_D42R0102_DARK_CAVE_ROUTE_31_ENTRANCE",
+      "name": "Dark Cave (Route 31 entrance)",
+      "oldRod": [
+        [
+          6,
+          8,
+          "BARBOACH"
+        ],
+        [
+          5,
+          7,
+          "WOOPER"
+        ],
+        [
+          6,
+          7,
+          "GOLDEEN"
+        ],
+        [
+          6,
+          8,
+          "TYMPOLE"
+        ],
+        [
+          7,
+          8,
+          "CORPHISH"
+        ]
+      ],
+      "goodRod": [
+        [
+          20,
+          20,
+          "BARBOACH"
+        ],
+        [
+          20,
+          20,
+          "WOOPER"
+        ],
+        [
+          20,
+          20,
+          "CORPHISH"
+        ],
+        [
+          20,
+          20,
+          "TYMPOLE"
+        ],
+        [
+          20,
+          20,
+          "BASCULIN"
+        ]
+      ],
+      "superRod": [
+        [
+          40,
+          40,
+          "WHISCASH"
+        ],
+        [
+          40,
+          40,
+          "QUAGSIRE"
+        ],
+        [
+          40,
+          40,
+          "CRAWDAUNT"
+        ],
+        [
+          40,
+          40,
+          "SEISMITOAD"
+        ],
+        [
+          40,
+          40,
+          "SEAKING"
+        ]
+      ],
+      "nightFish": "GOLDEEN",
+      "fishSwarm": "MAGIKARP"
+    }
+  ]
+}

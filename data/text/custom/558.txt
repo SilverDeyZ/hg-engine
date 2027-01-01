@@ -1,0 +1,11 @@
+Falkner: Welcome, challenger.\nI’m Falkner, the first Gym Leader.\rMy father taught me to read the wind.\nI train six Pokémon to master it.\rA fast foe can become slow.\nA safe switch can turn the tide.\rShow me how your team takes flight!\r
+Falkner: ...The wind has shifted.\nYour team read the battle well.\rYou’ve earned more than a victory.\nYou’ve earned your first League Badge.\rThis is the Zephyr Badge. Take it!\r
+{STRVAR_1 3, 0, 0} received\nthe Zephyr Badge from Falkner!
+Falkner: Your level cap is now 22.\nTraded Pokémon up to Lv. 20 obey.\rYou can use Rock Smash outside\nbattle now. Explore the rocky paths!\r
+Falkner: TM51 contains Roost.\nIt restores half of your max HP.\rYou can reuse TMs, so don’t be\nafraid to experiment.\rYour next challenge is Azalea Town.\nMay the wind guide you there.
+Falkner: Azalea Town is next.\nA whole new test awaits you.\rI’ll train harder, too.\nNext time, the wind will be mine!
+Yo! Champ in the making!\nYou must be here to challenge\fFalkner, the Gym Leader, right?\rYou are quite welcome.\n...Almost!\rThis city has a tower called the\nSprout Tower where Trainers\fcome to train themselves.\rChallenging Falkner may be too\ndifficult if you haven’t gone through\ftheir training.\fHa ha ha!
+Yo! Champ in the making!\nFalkner can change the battle’s pace.\rRock and Electric moves help, but\ndon’t rely on one type alone.\rThe cap is 15 before your first badge.\nBring a balanced team and a plan.
+Nice battle! Keep it up, and you’ll\nbe the Champ in no time at all!
+Violet City Pokémon Gym
+Violet City Pokémon Gym\rGym Leader: Falkner\nCertified Trainer!\f{STRVAR_1 3, 0, 0}

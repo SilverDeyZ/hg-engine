@@ -1,0 +1,46 @@
+{
+  "rom_sha256": "1e5ae909c795fd69a7056563c33fe06f33886ac8409136e9ae4a94afa0c25de6",
+  "kind": "controller-only",
+  "from": "fixtures/treecko_received.dst",
+  "steps": [
+    {
+      "id": "step01",
+      "actions": [
+        "A:8:2:100"
+      ]
+    },
+    {
+      "id": "step02",
+      "actions": [
+        "touch:217:70:100",
+        "A:10:2:80"
+      ]
+    },
+    {
+      "id": "step03",
+      "actions": [
+        "A:12:2:75"
+      ]
+    },
+    {
+      "id": "step04",
+      "actions": [
+        "DOWN:1:104:160"
+      ]
+    },
+    {
+      "id": "step05",
+      "actions": [
+        "A:8:2:65",
+        "DOWN:1:80:160"
+      ]
+    },
+    {
+      "id": "step06",
+      "actions": [
+        "300",
+        "A:6:2:70"
+      ]
+    }
+  ]
+}

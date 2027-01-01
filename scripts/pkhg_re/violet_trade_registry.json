@@ -1,0 +1,12 @@
+{
+  "source": "Violet City trade (NPC trade 0, T22R0601)",
+  "asked": {"species": "ZIGZAGOON", "form": 0},
+  "gift": {"species": "ZIGZAGOON", "form": 1},
+  "engine_encoding": 2311,
+  "regional_pokedex": "Zigzagoon and Linoone already in First Flight; regional form uses their base species index. Obstagoon not yet part of regional dex.",
+  "evolution": [
+    {"from": "Galarian Zigzagoon", "to": "Galarian Linoone", "level": 20},
+    {"from": "Galarian Linoone", "to": "Obstagoon", "level": 35}
+  ],
+  "notes": "The Gen I–VI early-registry generator is unchanged; Galarian form is a targeted exception to encounter planning. Check actual Pokédex form registration on the integrated build, and decide targeted Obstagoon dex inclusion before level 35 can be reached."
+}

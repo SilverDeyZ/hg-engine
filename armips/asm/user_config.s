@@ -5,6 +5,10 @@
 
 .open "base/arm9.bin", 0x02000000
 
+// Default new-game Options only (battleStyle bit 6); the normal getter and setter remain intact.
+.org 0x0202ACCC
+    orr r1, r0
+
 .if BATTLE_MODE_FORCE_SET | DEBUG_BATTLE_SCENARIOS
 
 .org 0x0202AD90
@@ -22,13 +26,6 @@ battleStyleSelectionCallback:
     orr r1, r2
     strh r1, [r0]
     bx lr
-
-.endif
-
-.if ALWAYS_UNCAPPED_FRAME_RATE | DEBUG_BATTLE_SCENARIOS
-
-.org 0x02000E28
-nop
 
 .endif
 
@@ -50,6 +47,23 @@ patch_uncapped_frame_rate:
     bx lr
 
 .pool
+
+.else
+
+// Restore both vanilla instructions and the SDK string occupied by the
+// battle-only trampoline. This is necessary on incremental builds where
+// armips modifies base/arm9.bin in place.
+.org 0x02000C3C
+.ascii "[SDK+UBIQUITOUS:SSL]"
+.byte 0, 0, 0, 0
+
+.org 0x02000E26
+    str r0, [r4, #0x2C]
+.if ALWAYS_UNCAPPED_FRAME_RATE | DEBUG_BATTLE_SCENARIOS
+    nop
+.else
+    str r5, [r4, #0x30]
+.endif
 
 .endif
 

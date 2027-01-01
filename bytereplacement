@@ -450,9 +450,9 @@ arm9 020550E0 1C C6 0F 02
 #ifdef EXPAND_TRAINER_PRIZE_MONEY
 
 # PrizeMoney table range
-0012 0223FBD0 8A
-0012 0223FBD4 8A
-0012 0223FBDC 8A
+0012 0223FBD0 8B
+0012 0223FBD4 8B
+0012 0223FBDC 8B
 
 #else
 
@@ -570,3 +570,8 @@ arm9 020701AC 08 E0
 
 # sub_02070854 always call GetMonPicHeightBySpeciesGenderForm
 arm9 020708B0 06 E0
+
+# pkHG-Re FF-R12: Dark Cave always uses the post-Flash weather (12 << 1).
+# Vanilla map-header weather bytes are 16 (11 << 1).
+arm9 020F777C 18
+arm9 020F7C74 18

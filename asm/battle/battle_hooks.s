@@ -783,3 +783,27 @@ ldr r0, =0x0224DB3C | 1 // Immediately after the switch case. No registers are i
 bx r0
 
 .pool
+
+
+// pkHG-Re: skip the vanilla EV routine only during Trainer School XP task.
+// Entry at 022463F0, after original function saved LR/r3-r7, allocated 40
+// bytes, and stored r0/r1 arguments. r4 is safe scratch because it's saved.
+// Exact displaced bytes: 10 1C 19 1C 05 22 00 24.
+.align 2
+.global PkhgReTrainingEvHook
+PkhgReTrainingEvHook:
+    ldr r4, =gPkhgReNoTrainingEV
+    ldrb r4, [r4]
+    cmp r4, #0
+    bne pkhg_re_skip_ev
+    mov r0, r2
+    mov r1, r3
+    mov r2, #5
+    ldr r4, =0x022463F9
+    mov r12, r4
+    mov r4, #0
+    bx r12
+pkhg_re_skip_ev:
+    add sp, #40
+    pop {r3-r7, pc}
+    .pool

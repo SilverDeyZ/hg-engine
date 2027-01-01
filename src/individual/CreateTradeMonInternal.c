@@ -12,6 +12,16 @@ void __attribute__((section(".init"))) CreateTradeMon_Internal(struct PartyPokem
     int heapId_2;
 
     CreateMon(mon, trade_dat->give_species, level, 32, TRUE, trade_dat->pid, OT_ID_PRESET, trade_dat->otId);
+    // Violet's trade is a Galarian Zigzagoon. Generate the standard species
+    // first, then set form before reading form-sensitive moves or ability.
+    // Preserve the traded record's fixed PID, OT, IVs and held item.
+    if (tradeno == NPC_TRADE_ROCKY_ONIX && trade_dat->give_species == SPECIES_ZIGZAGOON) {
+        u32 form = 1;
+        SetMonData(mon, MON_DATA_FORM, &form);
+        ResetPartyPokemonAbility(mon);
+        ClearMonMoves(mon);
+        InitBoxMonMoveset(&mon->box);
+    }
 
     heapId_2 = (int)heapId;
     name = _GetNpcTradeName(heapId_2, tradeno);

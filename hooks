@@ -671,3 +671,9 @@ arm9 ScrCmd_CreateRoamer 02045264 1
 0012 PlayerTrainerVictoryBGM_hook 0224DA9E 3
 
 0024 BugContest_Judge 02259940
+
+# pkHG-Re Trainer School only: suppress EV yield inside XP task, preserving original frame.
+0012 PkhgReTrainingEvHook 022463F0 4
+
+# R4: Strength activation/check respects Glacier; clear remains unconditional.
+arm9 PkHG_StrengthFlagAction 020668C0 3

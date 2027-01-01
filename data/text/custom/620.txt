@@ -1,0 +1,20 @@
+Hey, traveler! Care to try a\nMahogany Town specialty?\rOne RageCandyBar, 200 Poké Dollars.\nWant one? {YESNO 0}
+Thanks for stopping by!\rEnjoy the road to the east.\nThe Ice Path can be tricky.
+Thanks for stopping by!\rEnjoy the road to the east.\nThe Ice Path can be tricky.\r
+Back for a RageCandyBar?\nJust 200 Poké Dollars.\nWant one? {YESNO 0}
+I only have one to spare per Trainer.\nEnjoy the rest of your journey!
+I remember a person from as far as\nKanto came to buy one a long time ago.\rI happened to have none in stock then.\nThat person left rather upset.\rI felt kind of sorry for that.
+I remember a person from as far as\nKanto came to buy one a long time ago.\rI happened to have none in stock then.\nThat person left rather upset.\rI felt kind of sorry for that.\r
+You don’t have enough money.
+You don’t have enough money.\r
+Oh, fine then...
+Oh, fine then...\r
+                                           
+                                            
+Have you seen this guy with a\nblack cape?\rHe has been going back and forth\nbetween here and the Lake of Rage\fsaying strange radio waves are\fbeing transmitted.\rWho is he, I wonder.\n
+Are you off to see the GYARADOS\nrampage at the lake?
+MAGIKARP have returned to\nLake of Rage.\rThat should be splendid news for the\nanglers there.
+Visit Grandma’s shop. She sells\nstuff that nobody else has...\rYou want to buy stuff, right?\nSo buy stuff at my grandma’s!
+Mahogany Town\nHome of the Ninja
+Just a Souvenir Shop\rNothing Suspicious about It\nNo Need to Be Alarmed
+Mahogany Town Pokémon Gym\nLeader: Pryce\fThe Teacher of Winter’s Harshness

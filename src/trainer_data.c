@@ -145,6 +145,7 @@ const u8 sTrainerGenders[] = {
     [TRAINERCLASS_LEADER_CANDICE] = TRAINER_FEMALE,
     [TRAINERCLASS_LEADER_VOLKNER] = TRAINER_MALE,
     [TRAINERCLASS_CHAMPION_CYNTHIA] = TRAINER_FEMALE,
+    [TRAINERCLASS_PKHG_INSTRUCTOR] = TRAINER_MALE,
 };
 #else
 #define sTrainerGenders ((const TrainerGender *)0x020FFB90) // the vanilla address

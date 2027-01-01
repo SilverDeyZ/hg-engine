@@ -34,7 +34,11 @@ enum {
     ROCK_SMASH_TABLE_DEFAULT = 0,
     ROCK_SMASH_TABLE_RUINS_OF_ALPH,
     ROCK_SMASH_TABLE_CLIFF_CAVE,
-    NUM_ROCK_SMASH_TABLES
+    NUM_ROCK_SMASH_TABLES,
+    // Internal result IDs for the fossil-only rescue path. These are not
+    // valid map-data table IDs: the original three map tables remain exact.
+    ROCK_SMASH_TABLE_RUINS_FOSSIL_ONLY = NUM_ROCK_SMASH_TABLES,
+    ROCK_SMASH_TABLE_CLIFF_FOSSIL_ONLY
 };
 
 #define MAX_ROCK_SMASH_ITEMS_PER_TABLE 8

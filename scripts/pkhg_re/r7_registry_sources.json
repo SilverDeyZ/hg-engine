@@ -1,0 +1,20 @@
+{
+  "encounters": {
+    "ENCDATA_R45_ROUTE_45": {
+      "area": "Route 45 (mountain river)",
+      "methods": [
+        "oldRodSlots",
+        "goodRodSlots",
+        "superRodSlots"
+      ]
+    }
+  },
+  "statics": {
+    "AXEW": [
+      {
+        "area": "Route 46 (high ledge)",
+        "method": "Static encounter (Rock Climb; Plain Badge)"
+      }
+    ]
+  }
+}

@@ -713,6 +713,9 @@ SCR_SEQ_MEMBERS := $(shell printf '%s\n' $(notdir $(SCR_SEQ_SRCS)) | \
 	sed -E 's/^scr_seq_0*([0-9]+).*/\1/' | awk 'NF { printf "2_%03d ", $$0 }')
 SCR_SEQ_OBJS := $(addprefix $(SCR_SEQ_OBJ_DIR)/,$(SCR_SEQ_MEMBERS))
 
+# Shared R5 fossil service is included by both restoration scripts.
+$(SCR_SEQ_OBJ_DIR)/2_038 $(SCR_SEQ_OBJ_DIR)/2_755: $(SCR_SEQ_DEPENDENCIES_DIR)/include/pkhg_re_fossil_restore.inc
+
 # one rule per script so that a single edited script only reassembles itself, and so that -j works
 define SCR_SEQ_RULE
 $(SCR_SEQ_OBJ_DIR)/$(2): $(1) $$(SCR_SEQ_DEPS) | $(SCR_SEQ_OBJ_DIR)

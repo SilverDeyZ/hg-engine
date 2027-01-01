@@ -1,0 +1,30 @@
+                                                                                    
+                                                                                    
+                         
+                                                                                                                                                
+                                                                                                                                                
+                                               
+                          
+                              
+                              
+Bill built the Pokémon storage system.\rI use the PC to change my team\nbefore exploring a new route.
+I remember Team Rocket’s troubles\nthree years ago.\rThe city welcomed weary Trainers\nand their Pokémon into its homes.
+A traded Pokémon grows quickly.\rWithout enough Gym Badges, a\nhigh-level partner may disobey.
+Primo: Hello!\nI should be a familiar face to every\fPokémon fan. I’m from the TV show,\f“The Show Me Show!”\rI am Primo, the big brother!\rToday, would you, one of my fans,\ntell me what you think of me? {YESNO 0}
+Primo: Oh my...!\nIs that how you feel about me?!\rI never thought of it that way before.\nBy the way, how do you like the\fway I am so exciting and fun?\r
+Primo: Truly?\rThat gives me all-new energy so\nI can work even harder!\rGreat feedback! It’ll help me a lot.\nThank you for your continued support!
+You cannot possibly mean that you are\nnot interested in the big brother...?\rArrgh, that cannot be true!\nYou are just busy right now,\faren’t you? That must be it!\rWhy don’t you answer my questions\nwhen you’ve got time for me?\rSee you!
+Primo: ...!\rYou are no ordinary fan, knowing such\na thing!\rYou’re a Trainer, right?\nI’ll pull some strings for you.\rI think I can swing a deal to get you\na new wallpaper for your PC Boxes.\rMake sure you keep your channel\ntuned to “The Show Me Show!”\rAnd don’t forget about me, the\nbig brother!
+Primo: ...!\rYou are no ordinary fan, knowing such\na thing!\rYou are a Trainer, right?\nI’ll pull some strings for you.\rI think I can swing a deal so you\ncan receive a Mystery Gift.\rMake sure you keep your channel\ntuned to “The Show Me Show!”\rAnd don’t forget about me, the\nbig brother!
+Primo: ...!\rYou are no ordinary fan, knowing such\na thing!\rYou are a Trainer, right?\nI’ll pull some strings for you.\rI think I can swing a deal and\ngive you this Egg.\fYou take good care of it!\r
+{STRVAR_1 3, 0, 0} received the\n{STRVAR_1 0, 1, 0} Egg from Primo!
+Primo: ...!\rYou are no ordinary fan, knowing such\na thing!\rYou are a Trainer, right?\nI’ll pull some strings for you.\rI think I can swing a deal and\ngive you this Egg.\fYou take good care of it!\r...\rYour party is full, and I can’t\ngive it to you!
+Hmm...\rCan you tell me what kind of Trainer\nyou like best?\r
+Which kind of Trainer would you like\nto be? {YESNO 0}
+{STRVAR_1 14, 0, 0} is the kind of Trainer\nyou want to be? {YESNO 0}
+I see! So {STRVAR_1 14, 0, 0} is the kind\nof Trainer you like.\rIf that’s the case, others may\ncome to see you in the same way.\r
+Talk to me again if you want to\nlet me know what kind of Trainer\fyou like best.
+Hello! You’ve been mistaken for\n{STRVAR_1 14, 0, 0}, haven’t you?\rBut I think you can also pass for\na different kind of Trainer.\rSo, how about telling me what kind of\nTrainer you like?\r
+I study how Pokémon grow.\nSome take longer to catch up.\rHere, try this Exp. Share!
+Give the Exp. Share to a Pokémon.\nIt can earn Exp. Points without\fjoining the battle.\rLet everyone grow at their own pace.
+Your Bag is full.\nCome back when you have room.

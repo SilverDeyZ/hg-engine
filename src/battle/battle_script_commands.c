@@ -1439,6 +1439,10 @@ BOOL btl_scr_cmd_27_shouldgetexp(void *bw, struct BattleStruct *sp)
 
 // global variables to track experience
 u8 ALIGN4 scratchpad[4] = { 0, 0, 0, 0 };
+// Scoped to one synchronous call of the vanilla experience task. Never disable
+// EVs for wild Audino, normal trainer battles, or future battles.
+volatile u8 ALIGN4 gPkhgReNoTrainingEV = 0;
+
 
 #define monCount             scratchpad[0]
 #define monCountFromItem     scratchpad[1]
@@ -1460,6 +1464,11 @@ void Task_DistributeExp_Extend(void *arg0, void *work)
     struct EXP_CALCULATOR *expcalc = work;
     int exp_client_no = 0;
     struct BattleStruct *sp = expcalc->sp;
+    const u32 btype = BattleTypeGet(expcalc->bw);
+    const u32 enemyTrainer = BattleWork_GetTrainerIndex(expcalc->bw, BATTLER_ENEMY);
+    const BOOL pkhgTraining = (btype & BATTLE_TYPE_TRAINER)
+        && !(btype & (BATTLE_TYPE_LINK | BATTLE_TYPE_FRONTIER | BATTLE_TYPE_DOUBLES | BATTLE_TYPE_MULTI | BATTLE_TYPE_TAG))
+        && enemyTrainer >= PKHG_TRAINER_AUDINO_FIRST && enemyTrainer <= PKHG_TRAINER_AUDINO_LAST;
 
     client_no = (sp->fainting_client >> 1) & 1;
 
@@ -1626,7 +1635,7 @@ void Task_DistributeExp_Extend(void *arg0, void *work)
 
     // distribute effort values to level_cap pokémon who would otherwise not get it
     // 把基础点数分配给已经到达等级上限的宝可梦。
-    if (expcalc->seq_no == 0 && sel_mons_no < BattleWorkPokeCountGet(expcalc->bw, exp_client_no) && GetMonData(BattleWorkPokemonParamGet(expcalc->bw, exp_client_no, sel_mons_no), MON_DATA_LEVEL, NULL) == GetLevelCap()) {
+    if (!pkhgTraining && expcalc->seq_no == 0 && sel_mons_no < BattleWorkPokeCountGet(expcalc->bw, exp_client_no) && GetMonData(BattleWorkPokemonParamGet(expcalc->bw, exp_client_no, sel_mons_no), MON_DATA_LEVEL, NULL) == GetLevelCap()) {
         DistributeEffortValues(BattleWorkPokePartyGet(expcalc->bw, exp_client_no),
             sel_mons_no,
             sp->battlemon[sp->fainting_client].species,
@@ -1634,7 +1643,9 @@ void Task_DistributeExp_Extend(void *arg0, void *work)
     }
 
 _skipAllThis:
+    gPkhgReNoTrainingEV = pkhgTraining;
     Task_DistributeExp(arg0, work);
+    gPkhgReNoTrainingEV = 0;
 }
 
 #ifdef IMPLEMENT_CAPTURE_EXPERIENCE

@@ -1,0 +1,94 @@
+{
+  "kind": "R10 Tide Cave metadata; terrain prepacked by source generator; no ROM assets in Git",
+  "source_rom_sha256": "e11b3257bc0081d2e3e7985b26d111f3aeb45341156acda7de4091ce59677f17",
+  "allocation": {
+    "header": 538,
+    "header_old_alias": "MAP_R00/MAP_UNUSED",
+    "matrix": 288,
+    "land": 676,
+    "event": 491,
+    "script": 965,
+    "level_script": 966,
+    "message": 854,
+    "mapsec": 235,
+    "mapsec_message_archive": 279,
+    "area": 84,
+    "static_flag": 1039,
+    "static_sprite": 2507
+  },
+  "outside": {
+    "header": 67,
+    "land": 4,
+    "event": 64,
+    "new_warp_index": 5,
+    "entrance": [
+      539,
+      391
+    ],
+    "landing": [
+      539,
+      392
+    ],
+    "gate": [
+      539,
+      393
+    ],
+    "fixed_boulder": [
+      540,
+      392
+    ],
+    "gate_object_id": 8,
+    "left_lip": [
+      538,
+      392
+    ],
+    "gate_script": 10001,
+    "gate_hidden_temp": 16,
+    "fixed_boulder_representation": "native terrain rock01, PER0x8000; no Strength event",
+    "geometry_sha256": "2c4fc21f927b9a245a1918596e88b310fed5780f8a3e771d33beaf50197c2edb"
+  },
+  "inside": {
+    "entry": [
+      15,
+      28
+    ],
+    "warp_index": 0,
+    "squirtle": [
+      17,
+      11
+    ],
+    "level": 10,
+    "species": 7,
+    "object_id": 0,
+    "clear_on_outcomes": [
+      1,
+      4
+    ],
+    "whiteout_outcomes": [
+      2,
+      3
+    ],
+    "retain_outcomes": [
+      0,
+      2,
+      3,
+      5,
+      6
+    ],
+    "wild_bank": 255,
+    "geometry_sha256": "ebbd71c45f2cf7151702084b0591f544a58096b5babd18f616830b09e334dbf3"
+  },
+  "entry_guard": {
+    "type2_export": 2,
+    "type1_export": 3,
+    "temporary_var": 16388,
+    "check_badge": 0,
+    "safe_warp": [
+      67,
+      0,
+      539,
+      394,
+      1
+    ]
+  }
+}

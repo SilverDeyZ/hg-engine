@@ -1,0 +1,1005 @@
+{
+  "543": {
+    "0": {
+      "original_sha256": "b33b76ac8a02b2a59be0304f67d62959cf4dac1e87fb66d55dc47aae634e19d2",
+      "text": "Professor Elm: Hi, {STRVAR_1 3, 0, 0}!\nCome closer. I have something rare.\rThree Pokémon arrived from Hoenn.\nThey were entrusted to my lab.\rI’m studying how bonds affect\ntheir growth. Walking together\fmay reveal more than a lab can.\rChoose a partner, not a specimen.\nI want you to discover Johto together.\rThey’re in the machine over there.\r"
+    },
+    "1": {
+      "original_sha256": "81fd7af7fff9f1496224c0acbb11613d649ba852eb6f682a7d5a743b6e84e981",
+      "text": "Professor Elm: Hi, {STRVAR_1 3, 0, 0}!\nCome closer. I have something rare.\rThree Pokémon arrived from Hoenn.\nThey were entrusted to my lab.\rI’m studying how bonds affect\ntheir growth. Walking together\fmay reveal more than a lab can.\rChoose a partner, not a specimen.\nI want you to discover Johto together.\rThey’re in the machine over there.\r"
+    },
+    "4": {
+      "original_sha256": "2faea1d2bb6682234aa004b6804197e7e9be20c79ef68d23e376255460428aa5",
+      "text": "An email from Mr. Pokémon!\nHe’s found an unusual Egg.\rHe says a stone from Hoenn glowed\nwhen it was held close to the Egg.\rCould you bring the Egg here?\nHis house is north of Cherrygrove.\rChoose a partner from the machine.\nI’m counting on you.\r"
+    },
+    "35": {
+      "original_sha256": "0210a798891af8eeb4eb1b216b56ff4d58b34d7e291864f355209b7ac7405160",
+      "text": "Professor Elm: This is fascinating!\nLook at the pattern on the shell.\rSteven Stone saw a stone glow\nwhen he held it close to the Egg.\rI’ll examine the Egg and the notes.\nThere’s much more to learn yet.\r"
+    },
+    "36": {
+      "original_sha256": "9d4905ad40f5faf0491eb39694b39b09c4545695287fbd8af35e64593e5ea100",
+      "text": "Professor Elm: A Pokédex from Oak?!\r{STRVAR_1 3, 0, 0}, he must see something in you.\rWhy not see what you can learn\nfrom the Johto Gym challenge?\rFalkner is in Violet City.\nThe first badge is your next goal.\rIt takes more than high levels.\nTry different partners and moves!\r{STRVAR_1 3, 0, 0}, good luck out there!\r"
+    },
+    "37": {
+      "original_sha256": "9d4905ad40f5faf0491eb39694b39b09c4545695287fbd8af35e64593e5ea100",
+      "text": "Professor Elm: A Pokédex from Oak?!\r{STRVAR_1 3, 0, 0}, he must see something in you.\rWhy not see what you can learn\nfrom the Johto Gym challenge?\rFalkner is in Violet City.\nThe first badge is your next goal.\rIt takes more than high levels.\nTry different partners and moves!\r{STRVAR_1 3, 0, 0}, good luck out there!\r"
+    },
+    "106": {
+      "append": true,
+      "text": "One more thing. Steven Stone left\na stone for your partner.\rIt is called a Mega Stone.\nKeep it safe for now.\rWe have much to learn about it."
+    },
+    "107": {
+      "append": true,
+      "text": "Your Bag is full.\nCome back when you have room."
+    }
+  },
+  "377": {
+    "2": {
+      "original_sha256": "01470cba6b4a9a8a39d01d8c41e54ae39a617e20af3f25312bdc07cb5d065112",
+      "text": "Here it is. This is the Egg\nI told Professor Elm about.\r"
+    },
+    "3": {
+      "original_sha256": "9e04630ea3e31c3c22eb01bc8d5a84c7a0ec6fa6fad08b77ccce24bff1a91664",
+      "text": "A friend in Ecruteak found this Egg.\nWe couldn’t explain its markings.\rSteven Stone was visiting from Hoenn.\nHe showed me one of his rare stones.\rWhen he held it close to the Egg,\nthe stone began to glow.\rHe left some stones with Elm, too.\nI hope the Egg will help his research.\rPlease take the Egg and my notes\nto Professor Elm.\r"
+    },
+    "10": {
+      "original_sha256": "9e2e546872c2475a3e4b9142393540d5ad78b4c790361eb3b7d5474db55ac97d",
+      "text": "Professor Oak: An unusual partner!\nThat one comes from Hoenn, yes?\rJohto is changing. I’ve seen species\narrive that weren’t here years ago.\rYour journey may teach us more\nthan any survey I’ve conducted.\r"
+    },
+    "11": {
+      "original_sha256": "3f169fcd74e0d8f692dd8a88433a005919a105e5aa00c06b5c476b386b653a74",
+      "text": "Professor Oak: I have a request.\rUse this new Pokédex.\nIt records what you meet and catch.\rDon’t just follow the main road.\nThe side paths hold secrets, too.\r"
+    },
+    "0": {
+      "original_sha256": "8e8be1fdbe4c44b3d6a661bcc6de35321eba5b811a93744d7ad067e3c00fdf73",
+      "text": "Ah, you must be {STRVAR_1 3, 0, 0}.\rThanks for coming. I sent Elm a\nmessage about an unusual discovery.\r"
+    },
+    "1": {
+      "original_sha256": "8e8be1fdbe4c44b3d6a661bcc6de35321eba5b811a93744d7ad067e3c00fdf73",
+      "text": "Ah, you must be {STRVAR_1 3, 0, 0}.\rThanks for coming. I sent Elm a\nmessage about an unusual discovery.\r"
+    },
+    "4": {
+      "original_sha256": "73f1e3cd8b83c9f0d368c3d4d71bef60216fcb781712a440b35cf496953a3eca",
+      "text": "Going back to Elm? Let me give your\nPokémon a little rest before you go.\r"
+    },
+    "5": {
+      "original_sha256": "efa8bb02c0ae43b62ab87966403546ccff17c9b987959c2878fe0d12b3961902",
+      "text": "Sorry to send you all this way.\nPlease make sure Elm gets the Egg!"
+    },
+    "16": {
+      "original_sha256": "faa673bab6e93b685afb52fd69ecf2eaf0e59e412e542e6193e7a8ad950b6835",
+      "text": "Hm? That Red Scale! What’s that?\nA red GYARADOS?\fThat’s rare! I... I want it...\r{STRVAR_1 3, 0, 0}, would you\ncare to trade it?\rI can offer this Lucky Egg I got\nfrom Professor Oak.\rA Pokémon holding it earns more\nExp. Points. {YESNO 0}"
+    },
+    "17": {
+      "original_sha256": "faa673bab6e93b685afb52fd69ecf2eaf0e59e412e542e6193e7a8ad950b6835",
+      "text": "Hm? That Red Scale! What’s that?\nA red GYARADOS?\fThat’s rare! I... I want it...\r{STRVAR_1 3, 0, 0}, would you\ncare to trade it?\rI can offer this Lucky Egg I got\nfrom Professor Oak.\rA Pokémon holding it earns more\nExp. Points. {YESNO 0}"
+    }
+  },
+  "373": {
+    "9": {
+      "original_sha256": "75af578efedd24330e1ec107bc39bd7f18e64c51535d6d753c21e171b0b0aabe",
+      "text": "I’m surveying the Pokémon here.\nEven familiar grass can surprise me!\rI saw a Lillipup just this morning."
+    },
+    "12": {
+      "original_sha256": "890d568e63b3b4a96c0d9819914a0f87e25cce5ab0e5d279b8ac6c328d2f1aac",
+      "text": "I’m checking the Apricorn trees.\nThe trees here are worth a visit.\rTake an Apricorn Box with you\nand check the trees every day."
+    },
+    "13": {
+      "original_sha256": "7a07b836b2ab3f8e25015bbc3ba10599949f10cc7943520ebdca16484dfba2c5",
+      "text": "I even pick Apricorns after dark.\nThe trees are close to the path."
+    },
+    "14": {
+      "original_sha256": "093322605577f8ab4a98910b8dec0c4e5fa896027aa464e90a6e704e6a9d1203",
+      "text": "I pick Apricorns along this route.\nKurt in Azalea Town makes Balls\rfrom Apricorns. Isn’t that neat?"
+    },
+    "3": {
+      "original_sha256": "42ec4ed7e02e2364b889bf52239e41ab3495fcaf44148c52e5961a3ef5442299",
+      "text": "See? Just like that!\rIt’s better to lower your\ntarget’s HP more than I did,\for make it sleep or something.\rYou can try all kinds of things\nto see what works.\rHere are 25 Poké Balls. Good luck!\r"
+    },
+    "4": {
+      "original_sha256": "42ec4ed7e02e2364b889bf52239e41ab3495fcaf44148c52e5961a3ef5442299",
+      "text": "See? Just like that!\rIt’s better to lower your\ntarget’s HP more than I did,\for make it sleep or something.\rYou can try all kinds of things\nto see what works.\rHere are 25 Poké Balls. Good luck!\r"
+    },
+    "10": {
+      "original_sha256": "cbb105199b0545e66e2be09ef1a803c76f53165c7abbe458bb214734d2bb5bd9",
+      "text": "I jog here every morning.\nThe ledges are handy shortcuts!\rI can reach New Bark Town\nwithout running through tall grass."
+    },
+    "11": {
+      "original_sha256": "111235bf674949cb9f0aeb484bfb1c21ef12f6c5ff7626973eb8d16f42624fe7",
+      "text": "This is my Phanpy.\nWe like hiking the mountain trail.\rHead north to find Route 46.\nWatch your step on the slopes!"
+    },
+    "19": {
+      "append": true,
+      "text": "Phanpy: Phaaan!"
+    }
+  },
+  "375": {
+    "0": {
+      "original_sha256": "aea8c7da33218e00ba01a0ae0f78b74a5c145ba266bbb262ea7d2db1bb900217",
+      "text": "Go, BUNNELBY!\nTackle!\r"
+    },
+    "2": {
+      "original_sha256": "c92c1552e052537b2bf2a9e527da9851978d79d4d342c4e9fa11ac88398498bb",
+      "text": "You don’t need to wait for a rare\nPokémon to build a good team.\rTry the grass by the trees.\nBug Pokémon learn tricks early."
+    },
+    "3": {
+      "original_sha256": "c92c1552e052537b2bf2a9e527da9851978d79d4d342c4e9fa11ac88398498bb",
+      "text": "You don’t need to wait for a rare\nPokémon to build a good team.\rTry the grass by the trees.\nBug Pokémon learn tricks early."
+    },
+    "14": {
+      "append": true,
+      "text": "Aroma Lady: My herbs can heal\nyour Pokémon. Let me help for free."
+    },
+    "15": {
+      "append": true,
+      "text": "All better! Your team is ready.\nCome back whenever you need a rest."
+    }
+  },
+  "378": {
+    "11": {
+      "original_sha256": "3159b073431127ee1295f192960f8c9924390fd87a8950bc7cff03238447b65a",
+      "text": "I saw a Shinx by the road today.\nRock and Electric moves help a lot\fagainst Falkner’s Flying Pokémon."
+    },
+    "12": {
+      "original_sha256": "d91d09d95f303166c08ae8d7a70542be424072f73a808ebe7503f49c38d24e9e",
+      "text": "Dark Cave is more than a shortcut.\nAron and Nosepass live in the rock.\rSome rarer Pokémon hide there, too."
+    }
+  },
+  "406": {
+    "3": {
+      "original_sha256": "ff85f18d7189e04ff048542e15760019de65a2d1f55dc5749e5869e604ccd7b9",
+      "text": "Look beyond the main road.\nRoute 46 is a rocky habitat.\rPhanpy, Makuhita and even Aron\ncan be found among these ledges."
+    }
+  },
+  "054": {
+    "0": {
+      "original_sha256": "098498bd851cd0e6d2bbf9d2243f376f80978d28eac0fcd6baec6b6ac65af4fb",
+      "text": "The Elder awaits at the top.\nHis lesson is about more than power."
+    },
+    "1": {
+      "original_sha256": "06bbd8c7f45f5b70e33db3695b0701f45a76fbb883db200e41327e646b59e955",
+      "text": "Sprout Tower trains body and mind.\nAdapt when your usual moves fail."
+    },
+    "2": {
+      "original_sha256": "9adf86ea0259f45b371e60083961d3e1706991588d099bdb1ebc4b79ac415925",
+      "text": "The pillar bends but never breaks.\rLike a good Trainer, it can change\nwithout forgetting its roots."
+    },
+    "3": {
+      "original_sha256": "1d1bc5e9aadd789f25c74fae964a6ff4143eea11d2aee910bad83c828cdac7da",
+      "text": "The tower is home to spirits, too.\nNormal moves will not hit a Ghost."
+    }
+  },
+  "055": {
+    "0": {
+      "original_sha256": "d75b4d8f1eff3e4f838d582921023dc6a1ae3f71cc9935eb9c44c5b4b625b3af",
+      "text": "When a move fails, think again.\nThe tower rewards adaptability."
+    },
+    "1": {
+      "original_sha256": "e5576715033a1557bff379e9b2f2d7f5e46031da729a40f82859b523f4f02c22",
+      "text": "I sway with the wind.\nTry switching before you’re cornered."
+    }
+  },
+  "056": {
+    "0": {
+      "original_sha256": "725d29922e02d0676ec013a9f5b88c988a78c44b3f440578d47889d488806af3",
+      "text": "Elder: You have great talent.\nChoose a stone for your partner.\rBut strength alone is not a bond.\nListen to your Pokémon’s needs.\rPower without trust is fragile.\r"
+    },
+    "1": {
+      "original_sha256": "445598459888f87b4592a12b3849034ec7450daae925d75aac78d13a756e6875",
+      "text": "{STRVAR_1 3, 0, 0}: ...\rThe Elder spoke of trust.\nI beat him without any of that.\rA bond won’t teach you how to win.\nI’ll find my own way to power.\rGo on. See if his lessons help you.\r"
+    },
+    "3": {
+      "original_sha256": "0eb97e885716d13c4bb4539dfc6647addc99d3f0c3fe585a853b3ce475b09f14",
+      "text": "Welcome to the summit.\nThe pillar bends with the wind.\rA Trainer must do the same.\nA single plan cannot win every fight.\rShow me how you adapt!\r"
+    },
+    "4": {
+      "original_sha256": "f089552bfd1c325a9bff025cf7c5c10ec5b22c439db6c49e0e9ddb78a5761b97",
+      "text": "You did not rely on strength alone.\nThat’s the lesson of this tower.\rFalkner will test your pace next.\nThink about who moves first.\rFor your partner, choose one stone.\r"
+    },
+    "5": {
+      "original_sha256": "fa6465fb2e2f2e19c48de2b6359e94f54be8ce29e0635d73ba7004b9889d8f29",
+      "text": "Use it with your partner in mind.\nA choice is part of your bond."
+    },
+    "9": {
+      "append": true,
+      "text": "Which stone speaks to you?"
+    },
+    "10": {
+      "append": true,
+      "text": "Water Stone"
+    },
+    "11": {
+      "append": true,
+      "text": "Thunder Stone"
+    },
+    "12": {
+      "append": true,
+      "text": "Fire Stone"
+    },
+    "13": {
+      "append": true,
+      "text": "Sun Stone"
+    },
+    "14": {
+      "append": true,
+      "text": "Moon Stone"
+    },
+    "15": {
+      "append": true,
+      "text": "Leaf Stone"
+    },
+    "16": {
+      "append": true,
+      "text": "Ice Stone"
+    },
+    "17": {
+      "append": true,
+      "text": "Shiny Stone"
+    },
+    "18": {
+      "append": true,
+      "text": "More stones"
+    },
+    "19": {
+      "append": true,
+      "text": "Previous stones"
+    },
+    "20": {
+      "append": true,
+      "text": "Not now"
+    },
+    "21": {
+      "append": true,
+      "text": "Take your time.\nReturn whenever you are ready."
+    },
+    "22": {
+      "append": true,
+      "text": "Your Bag is full.\nCome back when you have room."
+    },
+    "23": {
+      "append": true,
+      "text": "You already have this TM."
+    }
+  },
+  "556": {
+    "5": {
+      "original_sha256": "fb6cab15d27b8e57eb8be4fa1fad7751467a3b36b48f54fd992be999f51e0827",
+      "text": "I come here to walk in the old city.\rSprout Tower is lovely, but Ghost\nPokémon haunt its stairs."
+    },
+    "6": {
+      "original_sha256": "b351001cacb7fe6eb15e9efa1be1832499ec530ba5ec343f3af6c4744fc00ea8",
+      "text": "The League caps levels at 15 until\nyou win the Zephyr Badge.\rA wise Trainer builds a balanced\nteam, not just a strong partner."
+    },
+    "7": {
+      "original_sha256": "b782347cca8a107070edabbfe6ea082c80e50f88a4d710c7f8472f866d3c7d5d",
+      "text": "Falkner trains six Pokémon now.\nHis father taught him wind and grace.\rWatch how he changes battle tempo."
+    },
+    "8": {
+      "original_sha256": "e47b354811e134c2d95603f9f56e064d31501d08d6aa18bfe51158ba4bf2f116",
+      "text": "Earl offers practice battles at the\nPokémon School.\rIt is a good place to train without\nwearing down your Pokémon."
+    },
+    "26": {
+      "original_sha256": "98b1741af62c91364120d9f7ea6abd343d8d390659bd6b9e31b1edc79bdf8410",
+      "text": "I help repair the old wooden roofs.\rEven the Mart and Pokémon Center\nkeep the city’s traditional colors."
+    },
+    "27": {
+      "original_sha256": "6f1960a282294b5576fe80aed5d7364cf6d411b1a4e7f55574bb0c044692b61f",
+      "text": "When the wind blows, the tower\nseems to dance!\rGrandma says the monks learn to\nmove with their Pokémon, too."
+    },
+    "28": {
+      "append": true,
+      "text": "I study the ruins south of town.\rThe pillars and old inscriptions\nremind us how much Johto has lost."
+    },
+    "29": {
+      "append": true,
+      "text": "The scent of Apricorn blossoms\nalways reminds me of Violet City.\rTrees bear fresh Apricorns each day.\nLook for them along old paths."
+    }
+  },
+  "558": {
+    "0": {
+      "original_sha256": "13a7d9586355c8e59c701d81f2389c226edd639d527abd06debb21381c0daeb2",
+      "text": "Falkner: Welcome, challenger.\nI’m Falkner, the first Gym Leader.\rMy father taught me to read the wind.\nI train six Pokémon to master it.\rA fast foe can become slow.\nA safe switch can turn the tide.\rShow me how your team takes flight!\r"
+    },
+    "1": {
+      "original_sha256": "38a1be3e75555732573e1779c25e7fe6b9efdf859f4ff59287af79d7f23d731c",
+      "text": "Falkner: ...The wind has shifted.\nYour team read the battle well.\rYou’ve earned more than a victory.\nYou’ve earned your first League Badge.\rThis is the Zephyr Badge. Take it!\r"
+    },
+    "3": {
+      "original_sha256": "0a4fa2a549693eac812d07e74bf155fe2b7935737ad23d5925668459af828be3",
+      "text": "Falkner: Your level cap is now 22.\nTraded Pokémon up to Lv. 20 obey.\rYou can use Rock Smash outside\nbattle now. Explore the rocky paths!\r"
+    },
+    "4": {
+      "original_sha256": "d9ec10e12c81ec6e05498a7fa9f50dfcc8def8a057f8140c9f5bf7190e1c5363",
+      "text": "Falkner: TM51 contains Roost.\nIt restores half of your max HP.\rYou can reuse TMs, so don’t be\nafraid to experiment.\rYour next challenge is Azalea Town.\nMay the wind guide you there."
+    },
+    "5": {
+      "original_sha256": "35076bd2e924a8844170d1ff6a94d91a7f6e584ac4bf56dd3346e0a0ef12a589",
+      "text": "Falkner: Azalea Town is next.\nA whole new test awaits you.\rI’ll train harder, too.\nNext time, the wind will be mine!"
+    },
+    "7": {
+      "original_sha256": "cf948b7d969fcf8785bf954db9cb6b8cfe297eb618ad8419a5034ffaf1bc6b8b",
+      "text": "Yo! Champ in the making!\nFalkner can change the battle’s pace.\rRock and Electric moves help, but\ndon’t rely on one type alone.\rThe cap is 15 before your first badge.\nBring a balanced team and a plan."
+    }
+  },
+  "390": {
+    "5": {
+      "original_sha256": "c349139326f4fa4e344ae631a8c93a64f7267142304044a778168f7f26c61ff3",
+      "text": "Rock Smash can break some boulders\nafter you earn the Zephyr Badge.\rYou can forget HMs like other moves.\nTeach it to whoever suits your team."
+    }
+  },
+  "560": {
+    "36": {
+      "append": true,
+      "text": "Earl, I am! Practice with Audino?\nNo fee, no prize, no EVs.\rYou gain experience up to the cap.\nTrain with me now? {YESNO 0}"
+    },
+    "37": {
+      "append": true,
+      "text": "Good practice! Stronger bonds!\nYour team is restored.\rTry another partner whenever you like."
+    },
+    "38": {
+      "append": true,
+      "text": "No worry! A lesson, not a defeat.\nYour Pokémon are restored.\rCome back anytime."
+    },
+    "7": {
+      "original_sha256": "895109add8e7b11a37c9a5d5e98ce0c46d5db1a50725e63b853a9990fd630b5f",
+      "text": "I’m taking notes on type matchups.\rA fast attack is no good if it\nwon’t affect the other Pokémon."
+    },
+    "10": {
+      "original_sha256": "b98db215184127aaa274c26f44becbb88d0517c997854e8423947ea8b4a03bf9",
+      "text": "...A held Berry can heal a Pokémon.\rOther items help with moves or\nexperience.\rI should write that down, too."
+    }
+  },
+  "542": {
+    "33": {
+      "original_sha256": "706d3d22c18cca9a7035175422159e26b6ecce4481d148c9e79142d6c1fd793c",
+      "text": "DEDENNE: Murfu.\r"
+    }
+  },
+  "545": {
+    "0": {
+      "original_sha256": "58e5ef283b005ea4140521f7c4aa274943051f6a9f0ef7bb2c521f59a4f5ea19",
+      "text": "Hi, {STRVAR_1 3, 0, 0}!\nYou’re finally awake.\fYour friend Lyra was just here.\rShe was playing hide-and-seek with\nher DEDENNE.\rOh, I almost forgot! Our acquaintance,\nProfessor Elm, was looking for you.\rHe said he had a favor to ask of you.\rYou know where the lab is, right?\nIt’s right next door to us.\rBy the way, do you have everything\nyou need to go out?\fHere, use this Bag to carry things...\r"
+    },
+    "1": {
+      "original_sha256": "27af2289e2aa9663870a1e8379a157c084068ce35aa74552a1b8883fe8913f79",
+      "text": "Hi, {STRVAR_1 3, 0, 0}!\nYou’re finally awake.\fYour friend Ethan was just here.\rHe was playing hide-and-seek with\nhis DEDENNE.\rOh, I almost forgot! Our acquaintance,\nProfessor Elm, was looking for you.\rHe said he had a favor to ask of you.\rYou know where the lab is, right?\nIt’s right next door to us.\rBy the way, do you have everything\nyou need to go out?\fHere, use this Bag to carry things...\r"
+    },
+    "39": {
+      "append": true,
+      "text": "And one more thing, dear.\nThese Running Shoes are for you.\rYou can hold B to run, or touch\nthe button on the Touch Screen."
+    },
+    "40": {
+      "append": true,
+      "text": "You received the Running Shoes!"
+    },
+    "41": {
+      "append": true,
+      "text": "Eevee has been looking for you\nsince you left home.\rI think it wants to travel with you.\nWill you take it along? {YESNO 0}"
+    },
+    "42": {
+      "append": true,
+      "text": "You already have six Pokémon\nwith you.\rMake room in your party and come\nback whenever you like."
+    },
+    "43": {
+      "append": true,
+      "text": "That’s all right, dear.\nEevee can wait here for you."
+    },
+    "44": {
+      "append": true,
+      "text": "Eevee joined your party!"
+    },
+    "45": {
+      "append": true,
+      "text": "Would you like to give Eevee\na nickname? {YESNO 0}"
+    },
+    "46": {
+      "append": true,
+      "text": "Eevee: Vee!"
+    },
+    "47": {
+      "append": true,
+      "text": "Eevee couldn’t join you just now.\nCome see me again later."
+    },
+    "48": {
+      "append": true,
+      "text": "Take good care of each other.\nI’ll always be here for you."
+    }
+  },
+  "549": {
+    "2": {
+      "original_sha256": "61d4d63b954cbf66756d683b2e681215e692dbb534714fbef2a82411b6dd8b7d",
+      "text": "Lyra: My DEDENNE is super cute...\nBut your {STRVAR_1 0, 1, 0} looks pretty\fgood, too, {STRVAR_1 3, 0, 0}!"
+    },
+    "3": {
+      "original_sha256": "0b4137908b064f2d8985e51a4c5a24ecce2215545e9fb36e292f676187067cf1",
+      "text": "Ethan: My DEDENNE is super cool...\nBut your {STRVAR_1 0, 1, 0} looks pretty\fgood, too, {STRVAR_1 3, 0, 0}!"
+    },
+    "4": {
+      "original_sha256": "30181e2b2b36cee8d057327cfb8c9d6ef396e3187e2f4cbbd82597114939ae55",
+      "text": "DEDENNE: Qurururoon."
+    }
+  },
+  "379": {
+    "6": {
+      "original_sha256": "889a2587b9c59d14e9408443b0f1429e8684dbdf1dc3ec8ce126e9058f178d0c",
+      "text": "Let’s go, DEDENNE!\r"
+    },
+    "7": {
+      "original_sha256": "7962f51cd479af14822723fad7f1650f1100da83e8a66e2a1c7536bbad446b76",
+      "text": "Come on, DEDENNE!\r"
+    }
+  },
+  "115": {
+    "62": {
+      "original_sha256": "52da9f9294313ca18fb8da8982ce1abfc44d9d35924eec7f640872d2a9f1f605",
+      "text": "Hey, my DEDENNE!\r"
+    },
+    "63": {
+      "original_sha256": "52da9f9294313ca18fb8da8982ce1abfc44d9d35924eec7f640872d2a9f1f605",
+      "text": "Hey, my DEDENNE!\r"
+    }
+  },
+  "265": {
+    "409": {
+      "original_sha256": "e60c9edb976eaed322b2098f09bef62c31210f0d7b293025078388b8adb25b02",
+      "text": "{STRVAR_1 1, 0, 0} seems to want to play with\nDEDENNE!"
+    }
+  },
+  "662": {
+    "11": {
+      "original_sha256": "4c539e3ba5a25d3691c3748a64258c086151acd0d6fbdc6bdc1c10047f49a6da",
+      "text": "Whenever DEDENNE gets excited,\nits whiskers spark.\rYesterday it lit up the room!\nMom thought the lamp had turned on.\rWell, I’ll talk to you more about\nPokémon later!"
+    }
+  },
+  "663": {
+    "11": {
+      "original_sha256": "0d1af2565ba19335cc1ef710c9745d0f5476be35c3e2b9313cea1db37a17d565",
+      "text": "DEDENNE loves to hide by the radio.\nIts whiskers make little sparks!\fI was so surprised!\rNow I give it a quiet place to rest.\rWell, talk to you later!\nBye-bye!"
+    },
+    "12": {
+      "original_sha256": "ad658f78fa3920d07b7b9345d8ba69a168ed7b58f9f18f0fb25e57c9586cded3",
+      "text": "I was walking with DEDENNE today.\nIt stopped to sniff the flowers,\fand its whiskers made bright sparks!\rIt was so cute! I wish you could\nhave seen it, too.\rWell, talk to you later, {STRVAR_1 3, 0, 0}."
+    }
+  },
+  "550": {
+    "0": {
+      "original_sha256": "ca00b8c1af5ed1b69ed6469f5240a7115979e5018f7890494359569037b6005d",
+      "text": "You’re a rookie Trainer, aren’t you?\nI can tell by that look in your eyes!\rA little advice from an old Trainer:\nexplore the rivers and the sea, too!",
+      "remove_terminal_pause": true
+    },
+    "9": {
+      "original_sha256": "13f33db51aac2f20f97b7da1fe716fd3d34aa5defb63623267b0df2fdbfa1713",
+      "text": "Ah, there you are!\nI forgot to give you something.\rLet me get you ready for the road.",
+      "remove_terminal_pause": true
+    },
+    "11": {
+      "original_sha256": "1cb901f78b4fc61b7825b92241efdc3e74bb0574d212581a999b81150b12d170",
+      "text": "{STRVAR_1 3, 0, 0}’s Pokégear\ncan now show the Town Map!",
+      "remove_terminal_pause": true
+    },
+    "16": {
+      "original_sha256": "fb1919086811db3eea1e70378492f95dc4cdd85514cb1a793d9c634df825e758",
+      "text": "The Guide Gent lives in the house\nby the sign, west of the entrance.\rHe knows a lot about Johto."
+    },
+    "18": {
+      "original_sha256": "9ee9ce01329a3b1597da6078d86bfe80659fdad4f1cb5a7ee39e95bbcbe42ecf",
+      "text": "Mr. Pokémon’s house is still farther\nup ahead.\rRunning Shoes will get you there\nquickly, but watch the tall grass!\rWhen you run, the noise will\nattract Pokémon and Trainers."
+    },
+    "25": {
+      "append": true,
+      "text": "Here! Take this Old Rod.\nI used to fish all over Johto."
+    },
+    "26": {
+      "append": true,
+      "text": "My house is just over there.\nI wish you luck on your journey!"
+    },
+    "27": {
+      "append": true,
+      "text": "Your Bag is full.\nCome see me at my house later."
+    },
+    "28": {
+      "append": true,
+      "text": "You obtained the Old Rod!"
+    },
+    "17": {
+      "original_sha256": "9f595f5aa8cec4e198b1688c11d73e52811f0d26961a8c234dd80b501088eb13",
+      "text": "I grow flowers near my house.\nPokémon like our patch of grass, too.\rI hope this city stays so peaceful."
+    },
+    "19": {
+      "original_sha256": "f5ace31d85b69ad945f78c753dc695fade12bcc043ea93ddcb7808aef44bbdbf",
+      "text": "The sea here is so peaceful.\nOlivine’s harbor is much busier.\rWhenever I travel inland,\nI miss the smell of the sea."
+    },
+    "29": {
+      "append": true,
+      "text": "I heard Basculin bite on Route 31.\nWould you show me one someday?\rI’ve never seen one up close!"
+    },
+    "30": {
+      "append": true,
+      "text": "Well, would you look at that!\nYou have a Basculin!\rLet me give you something for\nyour next fishing trip."
+    },
+    "31": {
+      "append": true,
+      "text": "You received 5 Net Balls!"
+    },
+    "32": {
+      "append": true,
+      "text": "Your Bag is full.\nCome back when you have room."
+    },
+    "33": {
+      "append": true,
+      "text": "Thanks for showing me that Basculin.\nGood luck with your next catch!"
+    }
+  },
+  "554": {
+    "1": {
+      "append": true,
+      "text": "I have a spare Old Rod for you.\nTry fishing along the coast!"
+    },
+    "2": {
+      "append": true,
+      "text": "Your Bag is full.\nCome back when you have room."
+    },
+    "3": {
+      "append": true,
+      "text": "You obtained the Old Rod!"
+    }
+  },
+  "562": {
+    "1": {
+      "original_sha256": "983bb256d139d3607e091a05c73725d57aa6c2c7d3d1fbe150f423b4f57c2ad1",
+      "text": "I collect Pokémon.\nDo you have a Hoenn Zigzagoon?\rWant my Galarian Zigzagoon? {YESNO 0}"
+    },
+    "2": {
+      "original_sha256": "13ba17cad4b60a98dcd8c047cf8b4217cba3e9acc25287ee3cb198243e9c878e",
+      "text": "Yay! I got a Hoenn Zigzagoon!\nThanks!"
+    },
+    "3": {
+      "original_sha256": "0d84a954058ac6f6360a18371d95e2a8fe61f4c61bd996e466607873dd330377",
+      "text": "That is not a Hoenn Zigzagoon.\fWhat a letdown..."
+    },
+    "4": {
+      "original_sha256": "33baa219f591602ef54d8425ba015239c7623177cbf4f048eb4d4df4344f74eb",
+      "text": "You don’t want to trade? Aww..."
+    },
+    "5": {
+      "original_sha256": "5d99b6048fc4365f9c736e2b702b48fd1e318f9b060a064e688b271cc93e6fc3",
+      "text": "How’s my Galarian Zigzagoon doing?"
+    }
+  },
+  "559": {
+    "27": {
+      "append": true,
+      "text": "I study how Pokémon grow.\nSome take longer to catch up.\rHere, try this Exp. Share!"
+    },
+    "28": {
+      "append": true,
+      "text": "Give the Exp. Share to a Pokémon.\nIt can earn Exp. Points without\fjoining the battle.\rLet everyone grow at their own pace."
+    },
+    "29": {
+      "append": true,
+      "text": "Your Bag is full.\nCome back when you have room."
+    },
+    "9": {
+      "original_sha256": "9ef7b749d49bff28fefc8f3f9487448a7fea23b196f59af7c23b7173ebb1b384",
+      "text": "Bill built the Pokémon storage system.\rI use the PC to change my team\nbefore exploring a new route."
+    },
+    "10": {
+      "original_sha256": "51df608009bac98f6557b5e974cf14c2ba4ed98cb2670399078ce70fac8e6c90",
+      "text": "I remember Team Rocket’s troubles\nthree years ago.\rThe city welcomed weary Trainers\nand their Pokémon into its homes."
+    },
+    "11": {
+      "original_sha256": "4d120a613f4bc9c6b3f02a497e00af3a504bc052667841fae38c25b1c9973904",
+      "text": "A traded Pokémon grows quickly.\rWithout enough Gym Badges, a\nhigh-level partner may disobey."
+    }
+  },
+  "620": {
+    "0": {
+      "original_sha256": "6a23ec1c97788047fc0f434c157b8cf2c1fba11d5f1fca3b51d5bb1ce5e49f6f",
+      "text": "Hey, traveler! Care to try a\nMahogany Town specialty?\rOne RageCandyBar, 200 Poké Dollars.\nWant one? {YESNO 0}"
+    },
+    "1": {
+      "original_sha256": "e60a5c6f6ce75826ec047ba765085d8886aa2fb0d86da7abadb509553793b659",
+      "text": "Thanks for stopping by!\rEnjoy the road to the east.\nThe Ice Path can be tricky."
+    },
+    "2": {
+      "original_sha256": "4e52eb37efe3c95d6cbdc15505bc25bd127b26c448f74923e45f4022ad947b00",
+      "text": "Thanks for stopping by!\rEnjoy the road to the east.\nThe Ice Path can be tricky.\r"
+    },
+    "3": {
+      "original_sha256": "be49eee32053d4219b919c8e20a12f0cfb696b7a541b9a4aee545cdb3e4132a2",
+      "text": "Back for a RageCandyBar?\nJust 200 Poké Dollars.\nWant one? {YESNO 0}"
+    },
+    "4": {
+      "original_sha256": "bcb5a9d6656d00e2c556cdbf29267e51c659b12b302df8729efd7f77e7ce13ff",
+      "text": "I only have one to spare per Trainer.\nEnjoy the rest of your journey!"
+    }
+  },
+  "629": {
+    "0": {
+      "original_sha256": "c5084bd63ec5785005b5ebebe6fdcc3ae476a8d5266b8a60e831bc372fe858af",
+      "text": "Hold on, Trainer!\rClair only accepts challengers with\nat least seven Johto Gym Badges.\rEarn your badges, then come back!"
+    },
+    "1": {
+      "original_sha256": "70f3a1b3f23239b9f5047feb7115961461c0c3b65f612932be28587c5485d2f6",
+      "text": "You have earned your place here.\rClair awaits. Good luck!"
+    }
+  },
+  "073": {
+    "25": {
+      "append": true,
+      "text": "I can restore fossils into Pokémon.\nWhich kind do you have?"
+    },
+    "26": {
+      "append": true,
+      "text": "Kanto fossils"
+    },
+    "27": {
+      "append": true,
+      "text": "Hoenn / Sinnoh"
+    },
+    "28": {
+      "append": true,
+      "text": "Unova / Kalos"
+    },
+    "29": {
+      "append": true,
+      "text": "Galar fragments"
+    },
+    "30": {
+      "append": true,
+      "text": "Cancel"
+    },
+    "31": {
+      "append": true,
+      "text": "Back"
+    },
+    "32": {
+      "append": true,
+      "text": "Restore your selection? {YESNO 0}"
+    },
+    "33": {
+      "append": true,
+      "text": "You don’t have the required fossil\nmaterial. Bring it here anytime."
+    },
+    "34": {
+      "append": true,
+      "text": "You need a free space in your party\nbefore I can restore a fossil."
+    },
+    "35": {
+      "append": true,
+      "text": "The restoration is complete!\nTake good care of your Pokémon."
+    },
+    "36": {
+      "append": true,
+      "text": "Come back whenever you’re ready."
+    },
+    "37": {
+      "append": true,
+      "text": "The restoration could not finish.\nYour fossils are safe."
+    },
+    "38": {
+      "append": true,
+      "text": "Helix Fossil"
+    },
+    "39": {
+      "append": true,
+      "text": "Dome Fossil"
+    },
+    "40": {
+      "append": true,
+      "text": "Old Amber"
+    },
+    "41": {
+      "append": true,
+      "text": "Root Fossil"
+    },
+    "42": {
+      "append": true,
+      "text": "Claw Fossil"
+    },
+    "43": {
+      "append": true,
+      "text": "Armor Fossil"
+    },
+    "44": {
+      "append": true,
+      "text": "Skull Fossil"
+    },
+    "45": {
+      "append": true,
+      "text": "Cover Fossil"
+    },
+    "46": {
+      "append": true,
+      "text": "Plume Fossil"
+    },
+    "47": {
+      "append": true,
+      "text": "Jaw Fossil"
+    },
+    "48": {
+      "append": true,
+      "text": "Sail Fossil"
+    },
+    "49": {
+      "append": true,
+      "text": "Bird + Drake"
+    },
+    "50": {
+      "append": true,
+      "text": "Bird + Dino"
+    },
+    "51": {
+      "append": true,
+      "text": "Fish + Drake"
+    },
+    "52": {
+      "append": true,
+      "text": "Fish + Dino"
+    }
+  },
+  "464": {
+    "30": {
+      "append": true,
+      "text": "I can restore fossils into Pokémon.\nWhich kind do you have?"
+    },
+    "31": {
+      "append": true,
+      "text": "Kanto fossils"
+    },
+    "32": {
+      "append": true,
+      "text": "Hoenn / Sinnoh"
+    },
+    "33": {
+      "append": true,
+      "text": "Unova / Kalos"
+    },
+    "34": {
+      "append": true,
+      "text": "Galar fragments"
+    },
+    "35": {
+      "append": true,
+      "text": "Cancel"
+    },
+    "36": {
+      "append": true,
+      "text": "Back"
+    },
+    "37": {
+      "append": true,
+      "text": "Restore your selection? {YESNO 0}"
+    },
+    "38": {
+      "append": true,
+      "text": "You don’t have the required fossil\nmaterial. Bring it here anytime."
+    },
+    "39": {
+      "append": true,
+      "text": "You need a free space in your party\nbefore I can restore a fossil."
+    },
+    "40": {
+      "append": true,
+      "text": "The restoration is complete!\nTake good care of your Pokémon."
+    },
+    "41": {
+      "append": true,
+      "text": "Come back whenever you’re ready."
+    },
+    "42": {
+      "append": true,
+      "text": "The restoration could not finish.\nYour fossils are safe."
+    },
+    "43": {
+      "append": true,
+      "text": "Helix Fossil"
+    },
+    "44": {
+      "append": true,
+      "text": "Dome Fossil"
+    },
+    "45": {
+      "append": true,
+      "text": "Old Amber"
+    },
+    "46": {
+      "append": true,
+      "text": "Root Fossil"
+    },
+    "47": {
+      "append": true,
+      "text": "Claw Fossil"
+    },
+    "48": {
+      "append": true,
+      "text": "Armor Fossil"
+    },
+    "49": {
+      "append": true,
+      "text": "Skull Fossil"
+    },
+    "50": {
+      "append": true,
+      "text": "Cover Fossil"
+    },
+    "51": {
+      "append": true,
+      "text": "Plume Fossil"
+    },
+    "52": {
+      "append": true,
+      "text": "Jaw Fossil"
+    },
+    "53": {
+      "append": true,
+      "text": "Sail Fossil"
+    },
+    "54": {
+      "append": true,
+      "text": "Bird + Drake"
+    },
+    "55": {
+      "append": true,
+      "text": "Bird + Dino"
+    },
+    "56": {
+      "append": true,
+      "text": "Fish + Drake"
+    },
+    "57": {
+      "append": true,
+      "text": "Fish + Dino"
+    }
+  },
+  "399": {
+    "5": {
+      "original_sha256": "4d09b69bb5a93a342c06664c3b4b6534127ee58697cf240fc9b24aa412f34430",
+      "text": "Oh, boy!\rSorry that I bumped into you.\rDid I hurt you?\rLet me make it up to you.\r"
+    },
+    "6": {
+      "original_sha256": "71dbf119eb2814dff580cca43a9d6f56d75eccd9b7d6a0cef2f4a61ac13b6ca9",
+      "text": "It’s called Rock Climb!\rWith the Plain Badge, you can climb\nrough rock walls.\fEnjoy a happy mountain-climbing life!\r"
+    },
+    "10": {
+      "append": true,
+      "text": "Your Bag has no room for the HM.\rSorry, I cannot hand it over.\r"
+    }
+  },
+  "113": {
+    "15": {
+      "original_sha256": "9e34caf6161aaf0b5bcea611d8b9e0ff9f1b031b367b5ff3a5ecb27bead90b9e",
+      "text": "Lance: That odd signal has finally\nstopped. The lake should be back to\fnormal. You’re the best!\rLet me thank you on behalf of all the\nPokémon. I found a useful HM here.\r"
+    },
+    "16": {
+      "original_sha256": "3b61344fbae8d80c526de3165f85918c290519a903518fdb2f2b53b7267d871b",
+      "text": "{STRVAR_1 3, 0, 0} received HM04 from Lance!"
+    },
+    "17": {
+      "original_sha256": "f3e0bcb5a55b7b6522dbb3223fe97ea39a398b89bf3b2052c320bba8831ea418",
+      "text": "Lance: That’s Strength.\rIt lets you move huge boulders.\rYou can use it in the field only with\nthe Glacier Badge from Mahogany Gym.\r"
+    },
+    "28": {
+      "append": true,
+      "text": "Your Bag has no room for Strength.\r"
+    }
+  },
+  "451": {
+    "9": {
+      "original_sha256": "3df30102291232fdfc312f0c064969b33c702588f3d76de282799a91d526c2a2",
+      "text": "Professor Oak: Ah, you’re collecting\nKanto Gym Badges.\rI imagine that it’s hard, but the\nexperience will surely help you.\rCome see me when you get them all.\nI’ll be waiting to hear your story.\fKeep it up, {STRVAR_1 3, 0, 0}!\r"
+    },
+    "10": {
+      "original_sha256": "3df30102291232fdfc312f0c064969b33c702588f3d76de282799a91d526c2a2",
+      "text": "Professor Oak: Ah, you’re collecting\nKanto Gym Badges.\rI imagine that it’s hard, but the\nexperience will surely help you.\rCome see me when you get them all.\nI’ll be waiting to hear your story.\fKeep it up, {STRVAR_1 3, 0, 0}!\r"
+    },
+    "55": {
+      "original_sha256": "d9579dd217f24d581407fb8f24704eaa59eb8ea05ab0cab90a8cc94aee6f4405",
+      "text": "Professor Oak: Good to see you!\rYou have come a very long way.\r"
+    },
+    "56": {
+      "original_sha256": "941d4380ff63a01cc92a0700c88a1e88faa63b44dc73f925d29fc2d6b803d344",
+      "text": "Professor Oak: Mt. Silver awaits.\rYou have earned this opportunity.\r"
+    },
+    "57": {
+      "original_sha256": "b3764d32eae6db408fa6be8ec0e85b86527cc7f2c0708caab7ce9ad18adc508c",
+      "text": "Mt. Silver awaits you.\rYou will discover all sorts\nof new things!"
+    }
+  },
+  "396": {
+    "15": {
+      "append": true,
+      "text": "Baoba: Now that we can keep in touch,\nI have something for you.\rThis HM contains Whirlpool.\rWith the Mineral Badge, you can cross\nwhirlpools in the field.\r"
+    },
+    "16": {
+      "append": true,
+      "text": "Your Bag has no room for the HM.\rI’ll keep it safe at the Safari Zone.\r"
+    },
+    "17": {
+      "append": true,
+      "text": "Your Pokégear could not register me.\rCome back and try again!\r"
+    }
+  },
+  "135": {
+    "97": {
+      "append": true,
+      "text": "Baoba: There you are!\rI have an HM for registered friends.\rThis is Whirlpool. With the Mineral\nBadge, you can cross whirlpools.\r"
+    },
+    "98": {
+      "append": true,
+      "text": "Your Bag has no room for the HM.\rCome back after making room.\r"
+    }
+  },
+  "675": {
+    "0": {
+      "original_sha256": "f73ba8bf6b81144a6bea93fbce026a3d8dd1cd16c9b4204dd0010ce5b79da1cb",
+      "text": "Nora"
+    },
+    "7": {
+      "original_sha256": "e59a85151e4b72257bf6158456e7500c89ea0db277c77a56421355dcbd7ddb93",
+      "text": "Have you seen my {STRVAR_1 0, 10, 0} lately?\rMy {STRVAR_1 0, 10, 0} loves to explore.\nWe’ve met other {STRVAR_1 0, 10, 0}, too.\rI think my {STRVAR_1 0, 10, 0} grows stronger\nwith every trip.\rLet’s see what {STRVAR_1 0, 10, 0} can do next!"
+    }
+  },
+  "553": {
+    "0": {
+      "original_sha256": "b31b06b26e9e70d68cfdb4af21c7ecb6baa03cceaf0075172eb4e9340c591ecf",
+      "text": "My son wants to be a Gym Leader.\nHe spends all day studying battles.\rI say a good Trainer learns from\nevery loss, too."
+    },
+    "1": {
+      "original_sha256": "996c72646636215349e02ef0a3ed2b6c596fa3614020c469eb01fb9f781b3112",
+      "text": "I’m making a list of Pokémon I like.\nI’d love to be a Gym Leader someday!\rI’d fill my Gym with Pokémon I met\non my own adventure!"
+    }
+  },
+  "555": {
+    "0": {
+      "original_sha256": "e010751d2ea449b394d37c2ce0ecb9b74e40b9dac29eeccfc35fde1583a3358c",
+      "text": "I sketch Pokémon that visit our city.\nTheir shapes change as they evolve.\rEvery drawing reminds me how much\nthey have grown."
+    },
+    "1": {
+      "original_sha256": "90917ef74871b3916fd6265bb9c24b618c574c7ee9b0ad510711115576e833ba",
+      "text": "My partner loves to run in the grass.\nIts nature suits it perfectly!\rMy friend’s Pokémon is much calmer."
+    }
+  },
+  "557": {
+    "0": {
+      "original_sha256": "c521090b686fc74af1967dd3ad3832bd6f4c9c3c9ac838f644ca746652514ea6",
+      "text": "A young Pokémon needs patience.\rGive it time to learn new moves\nand a team it can rely on."
+    },
+    "1": {
+      "original_sha256": "f9d9593459379e84d7a9c916306e17d8e1f883848ea5d042aa18d394f8600451",
+      "text": "A Pokémon holding a Berry can use\nit during battle.\rIt cannot use a Potion on its own.\nKeep both handy when you travel."
+    }
+  },
+  "561": {
+    "0": {
+      "original_sha256": "96760eecf553ada82e4f881eb0726373409435ea2756a7ac2d764ff7a9161f97",
+      "text": "My daughter names her Pokémon\nafter food she loves.\rPidgey means Strawberry to us!"
+    },
+    "3": {
+      "append": true,
+      "text": "I helped repair the temple roof\nwith my father when I was little.\rThe old city changes slowly.\nThat is why I still call it home."
+    }
+  },
+  "381": {
+    "5": {
+      "original_sha256": "788369ee5488361479c7aa9d6a556b462a07b7134e0a5d60d17aa180b67ab40f",
+      "text": "Ever reeled in a Qwilfish?\rI would love to see one. Show me\na Qwilfish in your party!"
+    },
+    "12": {
+      "append": true,
+      "text": "That is a fine Qwilfish!\rThanks for showing it to me.\nHere, take this as a gift."
+    },
+    "13": {
+      "append": true,
+      "text": "You received a Mystic Water!"
+    },
+    "14": {
+      "append": true,
+      "text": "Thanks again for showing me Qwilfish!\rMystic Water boosts Water-type moves."
+    },
+    "15": {
+      "append": true,
+      "text": "Your Bag is full. Make some room,\nthen come back with Qwilfish."
+    }
+  }
+}

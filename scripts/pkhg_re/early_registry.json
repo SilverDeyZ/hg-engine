@@ -1,0 +1,3952 @@
+{
+  "note": "Chapter 1 land tables plus R6 fishing/Rock Smash, R7 exploration, R8 Cherrygrove coastal grass and R9 Violet City urban grass. Hoenn starter families are listed first; the player receives just one. Existing R8 dex numbers are preserved; new urban families are appended. Family access is not proof that evolution conditions are already available.",
+  "regional_dex_entries": 402,
+  "land_direct_species": 77,
+  "direct_species": 132,
+  "family_species": 244,
+  "entries": {
+    "TREECKO": {
+      "family_first_pilot_route": "New Bark Town (starter choice)",
+      "direct_pilot_route": null,
+      "family": [
+        "TREECKO",
+        "GROVYLE",
+        "SCEPTILE"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "16",
+          "destination": "GROVYLE"
+        }
+      ]
+    },
+    "GROVYLE": {
+      "family_first_pilot_route": "New Bark Town (starter choice)",
+      "direct_pilot_route": null,
+      "family": [
+        "TREECKO",
+        "GROVYLE",
+        "SCEPTILE"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "36",
+          "destination": "SCEPTILE"
+        }
+      ]
+    },
+    "SCEPTILE": {
+      "family_first_pilot_route": "New Bark Town (starter choice)",
+      "direct_pilot_route": null,
+      "family": [
+        "TREECKO",
+        "GROVYLE",
+        "SCEPTILE"
+      ],
+      "evolutions": []
+    },
+    "TORCHIC": {
+      "family_first_pilot_route": "New Bark Town (starter choice)",
+      "direct_pilot_route": null,
+      "family": [
+        "TORCHIC",
+        "COMBUSKEN",
+        "BLAZIKEN"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "16",
+          "destination": "COMBUSKEN"
+        }
+      ]
+    },
+    "COMBUSKEN": {
+      "family_first_pilot_route": "New Bark Town (starter choice)",
+      "direct_pilot_route": null,
+      "family": [
+        "TORCHIC",
+        "COMBUSKEN",
+        "BLAZIKEN"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "36",
+          "destination": "BLAZIKEN"
+        }
+      ]
+    },
+    "BLAZIKEN": {
+      "family_first_pilot_route": "New Bark Town (starter choice)",
+      "direct_pilot_route": null,
+      "family": [
+        "TORCHIC",
+        "COMBUSKEN",
+        "BLAZIKEN"
+      ],
+      "evolutions": []
+    },
+    "MUDKIP": {
+      "family_first_pilot_route": "New Bark Town (starter choice)",
+      "direct_pilot_route": null,
+      "family": [
+        "MUDKIP",
+        "MARSHTOMP",
+        "SWAMPERT"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "16",
+          "destination": "MARSHTOMP"
+        }
+      ]
+    },
+    "MARSHTOMP": {
+      "family_first_pilot_route": "New Bark Town (starter choice)",
+      "direct_pilot_route": null,
+      "family": [
+        "MUDKIP",
+        "MARSHTOMP",
+        "SWAMPERT"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "36",
+          "destination": "SWAMPERT"
+        }
+      ]
+    },
+    "SWAMPERT": {
+      "family_first_pilot_route": "New Bark Town (starter choice)",
+      "direct_pilot_route": null,
+      "family": [
+        "MUDKIP",
+        "MARSHTOMP",
+        "SWAMPERT"
+      ],
+      "evolutions": []
+    },
+    "PIDGEY": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": 29,
+      "family": [
+        "PIDGEY",
+        "PIDGEOTTO",
+        "PIDGEOT"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "18",
+          "destination": "PIDGEOTTO"
+        }
+      ]
+    },
+    "PIDGEOTTO": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": null,
+      "family": [
+        "PIDGEY",
+        "PIDGEOTTO",
+        "PIDGEOT"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "36",
+          "destination": "PIDGEOT"
+        }
+      ]
+    },
+    "PIDGEOT": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": null,
+      "family": [
+        "PIDGEY",
+        "PIDGEOTTO",
+        "PIDGEOT"
+      ],
+      "evolutions": []
+    },
+    "SENTRET": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": 29,
+      "family": [
+        "SENTRET",
+        "FURRET"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "15",
+          "destination": "FURRET"
+        }
+      ]
+    },
+    "FURRET": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": null,
+      "family": [
+        "SENTRET",
+        "FURRET"
+      ],
+      "evolutions": []
+    },
+    "RATTATA": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": 29,
+      "family": [
+        "RATTATA",
+        "RATICATE"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "20",
+          "destination": "RATICATE"
+        }
+      ]
+    },
+    "RATICATE": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": null,
+      "family": [
+        "RATTATA",
+        "RATICATE"
+      ],
+      "evolutions": []
+    },
+    "ZIGZAGOON": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": 29,
+      "family": [
+        "ZIGZAGOON",
+        "LINOONE"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "20",
+          "destination": "LINOONE"
+        }
+      ]
+    },
+    "LINOONE": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": null,
+      "family": [
+        "ZIGZAGOON",
+        "LINOONE"
+      ],
+      "evolutions": []
+    },
+    "LILLIPUP": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": 29,
+      "family": [
+        "LILLIPUP",
+        "HERDIER",
+        "STOUTLAND"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "16",
+          "destination": "HERDIER"
+        }
+      ]
+    },
+    "HERDIER": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": null,
+      "family": [
+        "LILLIPUP",
+        "HERDIER",
+        "STOUTLAND"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "32",
+          "destination": "STOUTLAND"
+        }
+      ]
+    },
+    "STOUTLAND": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": null,
+      "family": [
+        "LILLIPUP",
+        "HERDIER",
+        "STOUTLAND"
+      ],
+      "evolutions": []
+    },
+    "HOPPIP": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": 29,
+      "family": [
+        "HOPPIP",
+        "SKIPLOOM",
+        "JUMPLUFF"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "18",
+          "destination": "SKIPLOOM"
+        }
+      ]
+    },
+    "SKIPLOOM": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": null,
+      "family": [
+        "HOPPIP",
+        "SKIPLOOM",
+        "JUMPLUFF"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "27",
+          "destination": "JUMPLUFF"
+        }
+      ]
+    },
+    "JUMPLUFF": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": null,
+      "family": [
+        "HOPPIP",
+        "SKIPLOOM",
+        "JUMPLUFF"
+      ],
+      "evolutions": []
+    },
+    "STARLY": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": 29,
+      "family": [
+        "STARLY",
+        "STARAVIA",
+        "STARAPTOR"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "14",
+          "destination": "STARAVIA"
+        }
+      ]
+    },
+    "STARAVIA": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": null,
+      "family": [
+        "STARLY",
+        "STARAVIA",
+        "STARAPTOR"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "34",
+          "destination": "STARAPTOR"
+        }
+      ]
+    },
+    "STARAPTOR": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": null,
+      "family": [
+        "STARLY",
+        "STARAVIA",
+        "STARAPTOR"
+      ],
+      "evolutions": []
+    },
+    "POOCHYENA": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": 29,
+      "family": [
+        "POOCHYENA",
+        "MIGHTYENA"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "18",
+          "destination": "MIGHTYENA"
+        }
+      ]
+    },
+    "MIGHTYENA": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": null,
+      "family": [
+        "POOCHYENA",
+        "MIGHTYENA"
+      ],
+      "evolutions": []
+    },
+    "HOOTHOOT": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": 29,
+      "family": [
+        "HOOTHOOT",
+        "NOCTOWL"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "20",
+          "destination": "NOCTOWL"
+        }
+      ]
+    },
+    "NOCTOWL": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": null,
+      "family": [
+        "HOOTHOOT",
+        "NOCTOWL"
+      ],
+      "evolutions": []
+    },
+    "FLETCHLING": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": 29,
+      "family": [
+        "FLETCHLING",
+        "FLETCHINDER",
+        "TALONFLAME"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "17",
+          "destination": "FLETCHINDER"
+        }
+      ]
+    },
+    "FLETCHINDER": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": null,
+      "family": [
+        "FLETCHLING",
+        "FLETCHINDER",
+        "TALONFLAME"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "35",
+          "destination": "TALONFLAME"
+        }
+      ]
+    },
+    "TALONFLAME": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": null,
+      "family": [
+        "FLETCHLING",
+        "FLETCHINDER",
+        "TALONFLAME"
+      ],
+      "evolutions": []
+    },
+    "BUNNELBY": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": 29,
+      "family": [
+        "BUNNELBY",
+        "DIGGERSBY"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "20",
+          "destination": "DIGGERSBY"
+        }
+      ]
+    },
+    "DIGGERSBY": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": null,
+      "family": [
+        "BUNNELBY",
+        "DIGGERSBY"
+      ],
+      "evolutions": []
+    },
+    "KRICKETOT": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": 29,
+      "family": [
+        "KRICKETOT",
+        "KRICKETUNE"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "10",
+          "destination": "KRICKETUNE"
+        }
+      ]
+    },
+    "KRICKETUNE": {
+      "family_first_pilot_route": 29,
+      "direct_pilot_route": null,
+      "family": [
+        "KRICKETOT",
+        "KRICKETUNE"
+      ],
+      "evolutions": []
+    },
+    "GEODUDE": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": 46,
+      "family": [
+        "GEODUDE",
+        "GRAVELER",
+        "GOLEM"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "25",
+          "destination": "GRAVELER"
+        }
+      ]
+    },
+    "GRAVELER": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": null,
+      "family": [
+        "GEODUDE",
+        "GRAVELER",
+        "GOLEM"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_TRADE",
+          "parameter": "0",
+          "destination": "GOLEM"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Cliff Cave",
+          "method": "Rock Smash"
+        }
+      ]
+    },
+    "GOLEM": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": null,
+      "family": [
+        "GEODUDE",
+        "GRAVELER",
+        "GOLEM"
+      ],
+      "evolutions": []
+    },
+    "SPEAROW": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": 46,
+      "family": [
+        "SPEAROW",
+        "FEAROW"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "20",
+          "destination": "FEAROW"
+        }
+      ]
+    },
+    "FEAROW": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": null,
+      "family": [
+        "SPEAROW",
+        "FEAROW"
+      ],
+      "evolutions": []
+    },
+    "PHANPY": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": 46,
+      "family": [
+        "PHANPY",
+        "DONPHAN"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "25",
+          "destination": "DONPHAN"
+        }
+      ]
+    },
+    "DONPHAN": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": null,
+      "family": [
+        "PHANPY",
+        "DONPHAN"
+      ],
+      "evolutions": []
+    },
+    "SANDSHREW": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": 46,
+      "family": [
+        "SANDSHREW",
+        "SANDSLASH"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "22",
+          "destination": "SANDSLASH"
+        }
+      ]
+    },
+    "SANDSLASH": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": null,
+      "family": [
+        "SANDSHREW",
+        "SANDSLASH"
+      ],
+      "evolutions": []
+    },
+    "MAKUHITA": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": 46,
+      "family": [
+        "MAKUHITA",
+        "HARIYAMA"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "24",
+          "destination": "HARIYAMA"
+        }
+      ]
+    },
+    "HARIYAMA": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": null,
+      "family": [
+        "MAKUHITA",
+        "HARIYAMA"
+      ],
+      "evolutions": []
+    },
+    "SHROOMISH": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": 46,
+      "family": [
+        "SHROOMISH",
+        "BRELOOM"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "23",
+          "destination": "BRELOOM"
+        }
+      ]
+    },
+    "BRELOOM": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": null,
+      "family": [
+        "SHROOMISH",
+        "BRELOOM"
+      ],
+      "evolutions": []
+    },
+    "ROGGENROLA": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": 46,
+      "family": [
+        "ROGGENROLA",
+        "BOLDORE",
+        "GIGALITH"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "25",
+          "destination": "BOLDORE"
+        }
+      ]
+    },
+    "BOLDORE": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": null,
+      "family": [
+        "ROGGENROLA",
+        "BOLDORE",
+        "GIGALITH"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_TRADE",
+          "parameter": "0",
+          "destination": "GIGALITH"
+        }
+      ]
+    },
+    "GIGALITH": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": null,
+      "family": [
+        "ROGGENROLA",
+        "BOLDORE",
+        "GIGALITH"
+      ],
+      "evolutions": []
+    },
+    "ONIX": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": 46,
+      "family": [
+        "ONIX",
+        "STEELIX"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_TRADE_ITEM",
+          "parameter": "ITEM_METAL_COAT",
+          "destination": "STEELIX"
+        }
+      ]
+    },
+    "STEELIX": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": null,
+      "family": [
+        "ONIX",
+        "STEELIX"
+      ],
+      "evolutions": []
+    },
+    "ARON": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": 46,
+      "family": [
+        "ARON",
+        "LAIRON",
+        "AGGRON"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "32",
+          "destination": "LAIRON"
+        }
+      ]
+    },
+    "LAIRON": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": null,
+      "family": [
+        "ARON",
+        "LAIRON",
+        "AGGRON"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "42",
+          "destination": "AGGRON"
+        }
+      ]
+    },
+    "AGGRON": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": null,
+      "family": [
+        "ARON",
+        "LAIRON",
+        "AGGRON"
+      ],
+      "evolutions": []
+    },
+    "DUNSPARCE": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": 46,
+      "family": [
+        "DUNSPARCE"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Dark Cave (Route 31 entrance)",
+          "method": "Rock Smash"
+        }
+      ]
+    },
+    "DWEBBLE": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": 46,
+      "family": [
+        "DWEBBLE",
+        "CRUSTLE"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "34",
+          "destination": "CRUSTLE"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Dark Cave (Route 31 entrance)",
+          "method": "Rock Smash"
+        }
+      ]
+    },
+    "CRUSTLE": {
+      "family_first_pilot_route": 46,
+      "direct_pilot_route": null,
+      "family": [
+        "DWEBBLE",
+        "CRUSTLE"
+      ],
+      "evolutions": []
+    },
+    "CATERPIE": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": 30,
+      "family": [
+        "CATERPIE",
+        "METAPOD",
+        "BUTTERFREE"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "7",
+          "destination": "METAPOD"
+        }
+      ]
+    },
+    "METAPOD": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": null,
+      "family": [
+        "CATERPIE",
+        "METAPOD",
+        "BUTTERFREE"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "10",
+          "destination": "BUTTERFREE"
+        }
+      ]
+    },
+    "BUTTERFREE": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": null,
+      "family": [
+        "CATERPIE",
+        "METAPOD",
+        "BUTTERFREE"
+      ],
+      "evolutions": []
+    },
+    "WEEDLE": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": 30,
+      "family": [
+        "WEEDLE",
+        "KAKUNA",
+        "BEEDRILL"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "7",
+          "destination": "KAKUNA"
+        }
+      ]
+    },
+    "KAKUNA": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": null,
+      "family": [
+        "WEEDLE",
+        "KAKUNA",
+        "BEEDRILL"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "10",
+          "destination": "BEEDRILL"
+        }
+      ]
+    },
+    "BEEDRILL": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": null,
+      "family": [
+        "WEEDLE",
+        "KAKUNA",
+        "BEEDRILL"
+      ],
+      "evolutions": []
+    },
+    "LEDYBA": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": 30,
+      "family": [
+        "LEDYBA",
+        "LEDIAN"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "18",
+          "destination": "LEDIAN"
+        }
+      ]
+    },
+    "LEDIAN": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": null,
+      "family": [
+        "LEDYBA",
+        "LEDIAN"
+      ],
+      "evolutions": []
+    },
+    "WURMPLE": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": 30,
+      "family": [
+        "WURMPLE",
+        "SILCOON",
+        "BEAUTIFLY",
+        "CASCOON",
+        "DUSTOX"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_PID_LO",
+          "parameter": "7",
+          "destination": "SILCOON"
+        },
+        {
+          "method": "EVO_LEVEL_PID_HI",
+          "parameter": "7",
+          "destination": "CASCOON"
+        }
+      ]
+    },
+    "SILCOON": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": null,
+      "family": [
+        "WURMPLE",
+        "SILCOON",
+        "BEAUTIFLY",
+        "CASCOON",
+        "DUSTOX"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "10",
+          "destination": "BEAUTIFLY"
+        }
+      ]
+    },
+    "BEAUTIFLY": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": null,
+      "family": [
+        "WURMPLE",
+        "SILCOON",
+        "BEAUTIFLY",
+        "CASCOON",
+        "DUSTOX"
+      ],
+      "evolutions": []
+    },
+    "CASCOON": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": null,
+      "family": [
+        "WURMPLE",
+        "SILCOON",
+        "BEAUTIFLY",
+        "CASCOON",
+        "DUSTOX"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "10",
+          "destination": "DUSTOX"
+        }
+      ]
+    },
+    "DUSTOX": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": null,
+      "family": [
+        "WURMPLE",
+        "SILCOON",
+        "BEAUTIFLY",
+        "CASCOON",
+        "DUSTOX"
+      ],
+      "evolutions": []
+    },
+    "SCATTERBUG": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": 30,
+      "family": [
+        "SCATTERBUG",
+        "SPEWPA",
+        "VIVILLON"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "9",
+          "destination": "SPEWPA"
+        }
+      ]
+    },
+    "SPEWPA": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": null,
+      "family": [
+        "SCATTERBUG",
+        "SPEWPA",
+        "VIVILLON"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "12",
+          "destination": "VIVILLON"
+        }
+      ]
+    },
+    "VIVILLON": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": null,
+      "family": [
+        "SCATTERBUG",
+        "SPEWPA",
+        "VIVILLON"
+      ],
+      "evolutions": []
+    },
+    "BUDEW": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": 30,
+      "family": [
+        "BUDEW",
+        "ROSELIA",
+        "ROSERADE"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_FRIENDSHIP_DAY",
+          "parameter": "0",
+          "destination": "ROSELIA"
+        }
+      ]
+    },
+    "ROSELIA": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": null,
+      "family": [
+        "BUDEW",
+        "ROSELIA",
+        "ROSERADE"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_STONE",
+          "parameter": "ITEM_SHINY_STONE",
+          "destination": "ROSERADE"
+        }
+      ]
+    },
+    "ROSERADE": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": null,
+      "family": [
+        "BUDEW",
+        "ROSELIA",
+        "ROSERADE"
+      ],
+      "evolutions": []
+    },
+    "SPINARAK": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": 30,
+      "family": [
+        "SPINARAK",
+        "ARIADOS"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "22",
+          "destination": "ARIADOS"
+        }
+      ]
+    },
+    "ARIADOS": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": null,
+      "family": [
+        "SPINARAK",
+        "ARIADOS"
+      ],
+      "evolutions": []
+    },
+    "SEWADDLE": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": 30,
+      "family": [
+        "SEWADDLE",
+        "SWADLOON",
+        "LEAVANNY"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "20",
+          "destination": "SWADLOON"
+        }
+      ]
+    },
+    "SWADLOON": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": null,
+      "family": [
+        "SEWADDLE",
+        "SWADLOON",
+        "LEAVANNY"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_FRIENDSHIP",
+          "parameter": "0",
+          "destination": "LEAVANNY"
+        }
+      ]
+    },
+    "LEAVANNY": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": null,
+      "family": [
+        "SEWADDLE",
+        "SWADLOON",
+        "LEAVANNY"
+      ],
+      "evolutions": []
+    },
+    "VENIPEDE": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": 30,
+      "family": [
+        "VENIPEDE",
+        "WHIRLIPEDE",
+        "SCOLIPEDE"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "22",
+          "destination": "WHIRLIPEDE"
+        }
+      ]
+    },
+    "WHIRLIPEDE": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": null,
+      "family": [
+        "VENIPEDE",
+        "WHIRLIPEDE",
+        "SCOLIPEDE"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "30",
+          "destination": "SCOLIPEDE"
+        }
+      ]
+    },
+    "SCOLIPEDE": {
+      "family_first_pilot_route": 30,
+      "direct_pilot_route": null,
+      "family": [
+        "VENIPEDE",
+        "WHIRLIPEDE",
+        "SCOLIPEDE"
+      ],
+      "evolutions": []
+    },
+    "BELLSPROUT": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": 31,
+      "family": [
+        "BELLSPROUT",
+        "WEEPINBELL",
+        "VICTREEBEL"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "21",
+          "destination": "WEEPINBELL"
+        }
+      ]
+    },
+    "WEEPINBELL": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": null,
+      "family": [
+        "BELLSPROUT",
+        "WEEPINBELL",
+        "VICTREEBEL"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_STONE",
+          "parameter": "ITEM_LEAF_STONE",
+          "destination": "VICTREEBEL"
+        }
+      ]
+    },
+    "VICTREEBEL": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": null,
+      "family": [
+        "BELLSPROUT",
+        "WEEPINBELL",
+        "VICTREEBEL"
+      ],
+      "evolutions": []
+    },
+    "WOOPER": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": 31,
+      "family": [
+        "WOOPER",
+        "QUAGSIRE"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "20",
+          "destination": "QUAGSIRE"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Route 30",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Route 30",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Dark Cave (Route 31 entrance)",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Dark Cave (Route 31 entrance)",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Ruins of Alph",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Ruins of Alph",
+          "method": "Good Rod"
+        }
+      ]
+    },
+    "QUAGSIRE": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": null,
+      "family": [
+        "WOOPER",
+        "QUAGSIRE"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Route 30",
+          "method": "Super Rod"
+        },
+        {
+          "area": "Dark Cave (Route 31 entrance)",
+          "method": "Super Rod"
+        },
+        {
+          "area": "Ruins of Alph",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "LOTAD": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": 31,
+      "family": [
+        "LOTAD",
+        "LOMBRE",
+        "LUDICOLO"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "14",
+          "destination": "LOMBRE"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Route 30",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Violet City",
+          "method": "Good Rod"
+        }
+      ]
+    },
+    "LOMBRE": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": null,
+      "family": [
+        "LOTAD",
+        "LOMBRE",
+        "LUDICOLO"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_STONE",
+          "parameter": "ITEM_WATER_STONE",
+          "destination": "LUDICOLO"
+        }
+      ]
+    },
+    "LUDICOLO": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": null,
+      "family": [
+        "LOTAD",
+        "LOMBRE",
+        "LUDICOLO"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Route 30",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "SHINX": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": 31,
+      "family": [
+        "SHINX",
+        "LUXIO",
+        "LUXRAY"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "15",
+          "destination": "LUXIO"
+        }
+      ]
+    },
+    "LUXIO": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": null,
+      "family": [
+        "SHINX",
+        "LUXIO",
+        "LUXRAY"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "30",
+          "destination": "LUXRAY"
+        }
+      ]
+    },
+    "LUXRAY": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": null,
+      "family": [
+        "SHINX",
+        "LUXIO",
+        "LUXRAY"
+      ],
+      "evolutions": []
+    },
+    "NIDORAN_F": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": 31,
+      "family": [
+        "NIDORAN_F",
+        "NIDORINA",
+        "NIDOQUEEN"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "16",
+          "destination": "NIDORINA"
+        }
+      ]
+    },
+    "NIDORINA": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": null,
+      "family": [
+        "NIDORAN_F",
+        "NIDORINA",
+        "NIDOQUEEN"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_STONE",
+          "parameter": "ITEM_MOON_STONE",
+          "destination": "NIDOQUEEN"
+        }
+      ]
+    },
+    "NIDOQUEEN": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": null,
+      "family": [
+        "NIDORAN_F",
+        "NIDORINA",
+        "NIDOQUEEN"
+      ],
+      "evolutions": []
+    },
+    "NIDORAN_M": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": 31,
+      "family": [
+        "NIDORAN_M",
+        "NIDORINO",
+        "NIDOKING"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "16",
+          "destination": "NIDORINO"
+        }
+      ]
+    },
+    "NIDORINO": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": null,
+      "family": [
+        "NIDORAN_M",
+        "NIDORINO",
+        "NIDOKING"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_STONE",
+          "parameter": "ITEM_MOON_STONE",
+          "destination": "NIDOKING"
+        }
+      ]
+    },
+    "NIDOKING": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": null,
+      "family": [
+        "NIDORAN_M",
+        "NIDORINO",
+        "NIDOKING"
+      ],
+      "evolutions": []
+    },
+    "PSYDUCK": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": 31,
+      "family": [
+        "PSYDUCK",
+        "GOLDUCK"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "33",
+          "destination": "GOLDUCK"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Violet City",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Violet City",
+          "method": "Good Rod"
+        }
+      ]
+    },
+    "GOLDUCK": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": null,
+      "family": [
+        "PSYDUCK",
+        "GOLDUCK"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Violet City",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "ZUBAT": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": 31,
+      "family": [
+        "ZUBAT",
+        "GOLBAT",
+        "CROBAT"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "22",
+          "destination": "GOLBAT"
+        }
+      ]
+    },
+    "GOLBAT": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": null,
+      "family": [
+        "ZUBAT",
+        "GOLBAT",
+        "CROBAT"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_FRIENDSHIP",
+          "parameter": "0",
+          "destination": "CROBAT"
+        }
+      ]
+    },
+    "CROBAT": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": null,
+      "family": [
+        "ZUBAT",
+        "GOLBAT",
+        "CROBAT"
+      ],
+      "evolutions": []
+    },
+    "MAREEP": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": 31,
+      "family": [
+        "MAREEP",
+        "FLAAFFY",
+        "AMPHAROS"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "15",
+          "destination": "FLAAFFY"
+        }
+      ]
+    },
+    "FLAAFFY": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": null,
+      "family": [
+        "MAREEP",
+        "FLAAFFY",
+        "AMPHAROS"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "30",
+          "destination": "AMPHAROS"
+        }
+      ]
+    },
+    "AMPHAROS": {
+      "family_first_pilot_route": 31,
+      "direct_pilot_route": null,
+      "family": [
+        "MAREEP",
+        "FLAAFFY",
+        "AMPHAROS"
+      ],
+      "evolutions": []
+    },
+    "WOOBAT": {
+      "family_first_pilot_route": "Dark Cave (Route 31)",
+      "direct_pilot_route": "Dark Cave (Route 31)",
+      "family": [
+        "WOOBAT",
+        "SWOOBAT"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_FRIENDSHIP",
+          "parameter": "0",
+          "destination": "SWOOBAT"
+        }
+      ]
+    },
+    "SWOOBAT": {
+      "family_first_pilot_route": "Dark Cave (Route 31)",
+      "direct_pilot_route": null,
+      "family": [
+        "WOOBAT",
+        "SWOOBAT"
+      ],
+      "evolutions": []
+    },
+    "WHISMUR": {
+      "family_first_pilot_route": "Dark Cave (Route 31)",
+      "direct_pilot_route": "Dark Cave (Route 31)",
+      "family": [
+        "WHISMUR",
+        "LOUDRED",
+        "EXPLOUD"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "20",
+          "destination": "LOUDRED"
+        }
+      ]
+    },
+    "LOUDRED": {
+      "family_first_pilot_route": "Dark Cave (Route 31)",
+      "direct_pilot_route": null,
+      "family": [
+        "WHISMUR",
+        "LOUDRED",
+        "EXPLOUD"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "40",
+          "destination": "EXPLOUD"
+        }
+      ]
+    },
+    "EXPLOUD": {
+      "family_first_pilot_route": "Dark Cave (Route 31)",
+      "direct_pilot_route": null,
+      "family": [
+        "WHISMUR",
+        "LOUDRED",
+        "EXPLOUD"
+      ],
+      "evolutions": []
+    },
+    "DIGLETT": {
+      "family_first_pilot_route": "Dark Cave (Route 31)",
+      "direct_pilot_route": "Dark Cave (Route 31)",
+      "family": [
+        "DIGLETT",
+        "DUGTRIO"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "26",
+          "destination": "DUGTRIO"
+        }
+      ]
+    },
+    "DUGTRIO": {
+      "family_first_pilot_route": "Dark Cave (Route 31)",
+      "direct_pilot_route": null,
+      "family": [
+        "DIGLETT",
+        "DUGTRIO"
+      ],
+      "evolutions": []
+    },
+    "NOSEPASS": {
+      "family_first_pilot_route": "Dark Cave (Route 31)",
+      "direct_pilot_route": "Dark Cave (Route 31)",
+      "family": [
+        "NOSEPASS",
+        "PROBOPASS"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_MAGNETIC_FIELD",
+          "parameter": "0",
+          "destination": "PROBOPASS"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Ruins of Alph",
+          "method": "Rock Smash"
+        }
+      ]
+    },
+    "PROBOPASS": {
+      "family_first_pilot_route": "Dark Cave (Route 31)",
+      "direct_pilot_route": null,
+      "family": [
+        "NOSEPASS",
+        "PROBOPASS"
+      ],
+      "evolutions": []
+    },
+    "SABLEYE": {
+      "family_first_pilot_route": "Dark Cave (Route 31)",
+      "direct_pilot_route": "Dark Cave (Route 31)",
+      "family": [
+        "SABLEYE"
+      ],
+      "evolutions": []
+    },
+    "MAWILE": {
+      "family_first_pilot_route": "Dark Cave (Route 31)",
+      "direct_pilot_route": "Dark Cave (Route 31)",
+      "family": [
+        "MAWILE"
+      ],
+      "evolutions": []
+    },
+    "GASTLY": {
+      "family_first_pilot_route": "Sprout Tower 2F",
+      "direct_pilot_route": "Sprout Tower 2F",
+      "family": [
+        "GASTLY",
+        "HAUNTER",
+        "GENGAR"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "25",
+          "destination": "HAUNTER"
+        }
+      ]
+    },
+    "HAUNTER": {
+      "family_first_pilot_route": "Sprout Tower 2F",
+      "direct_pilot_route": null,
+      "family": [
+        "GASTLY",
+        "HAUNTER",
+        "GENGAR"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_TRADE",
+          "parameter": "0",
+          "destination": "GENGAR"
+        }
+      ]
+    },
+    "GENGAR": {
+      "family_first_pilot_route": "Sprout Tower 2F",
+      "direct_pilot_route": null,
+      "family": [
+        "GASTLY",
+        "HAUNTER",
+        "GENGAR"
+      ],
+      "evolutions": []
+    },
+    "SHUPPET": {
+      "family_first_pilot_route": "Sprout Tower 2F",
+      "direct_pilot_route": "Sprout Tower 2F",
+      "family": [
+        "SHUPPET",
+        "BANETTE"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "37",
+          "destination": "BANETTE"
+        }
+      ]
+    },
+    "BANETTE": {
+      "family_first_pilot_route": "Sprout Tower 2F",
+      "direct_pilot_route": null,
+      "family": [
+        "SHUPPET",
+        "BANETTE"
+      ],
+      "evolutions": []
+    },
+    "DUSKULL": {
+      "family_first_pilot_route": "Sprout Tower 2F",
+      "direct_pilot_route": "Sprout Tower 2F",
+      "family": [
+        "DUSKULL",
+        "DUSCLOPS",
+        "DUSKNOIR"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "37",
+          "destination": "DUSCLOPS"
+        }
+      ]
+    },
+    "DUSCLOPS": {
+      "family_first_pilot_route": "Sprout Tower 2F",
+      "direct_pilot_route": null,
+      "family": [
+        "DUSKULL",
+        "DUSCLOPS",
+        "DUSKNOIR"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_TRADE_ITEM",
+          "parameter": "ITEM_REAPER_CLOTH",
+          "destination": "DUSKNOIR"
+        }
+      ]
+    },
+    "DUSKNOIR": {
+      "family_first_pilot_route": "Sprout Tower 2F",
+      "direct_pilot_route": null,
+      "family": [
+        "DUSKULL",
+        "DUSCLOPS",
+        "DUSKNOIR"
+      ],
+      "evolutions": []
+    },
+    "CHINGLING": {
+      "family_first_pilot_route": "Sprout Tower 2F",
+      "direct_pilot_route": "Sprout Tower 2F",
+      "family": [
+        "CHINGLING",
+        "CHIMECHO"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_FRIENDSHIP_NIGHT",
+          "parameter": "0",
+          "destination": "CHIMECHO"
+        }
+      ]
+    },
+    "CHIMECHO": {
+      "family_first_pilot_route": "Sprout Tower 2F",
+      "direct_pilot_route": null,
+      "family": [
+        "CHINGLING",
+        "CHIMECHO"
+      ],
+      "evolutions": []
+    },
+    "BALTOY": {
+      "family_first_pilot_route": "Sprout Tower 2F",
+      "direct_pilot_route": "Sprout Tower 2F",
+      "family": [
+        "BALTOY",
+        "CLAYDOL"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "36",
+          "destination": "CLAYDOL"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Ruins of Alph",
+          "method": "Rock Smash"
+        }
+      ]
+    },
+    "CLAYDOL": {
+      "family_first_pilot_route": "Sprout Tower 2F",
+      "direct_pilot_route": null,
+      "family": [
+        "BALTOY",
+        "CLAYDOL"
+      ],
+      "evolutions": []
+    },
+    "NATU": {
+      "family_first_pilot_route": "Sprout Tower 2F",
+      "direct_pilot_route": "Sprout Tower 2F",
+      "family": [
+        "NATU",
+        "XATU"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "25",
+          "destination": "XATU"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Violet City",
+          "method": "Grass"
+        }
+      ]
+    },
+    "XATU": {
+      "family_first_pilot_route": "Sprout Tower 2F",
+      "direct_pilot_route": null,
+      "family": [
+        "NATU",
+        "XATU"
+      ],
+      "evolutions": []
+    },
+    "BRONZOR": {
+      "family_first_pilot_route": "Sprout Tower 2F",
+      "direct_pilot_route": "Sprout Tower 2F",
+      "family": [
+        "BRONZOR",
+        "BRONZONG"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "33",
+          "destination": "BRONZONG"
+        }
+      ]
+    },
+    "BRONZONG": {
+      "family_first_pilot_route": "Sprout Tower 2F",
+      "direct_pilot_route": null,
+      "family": [
+        "BRONZOR",
+        "BRONZONG"
+      ],
+      "evolutions": []
+    },
+    "YAMASK": {
+      "family_first_pilot_route": "Sprout Tower 2F",
+      "direct_pilot_route": "Sprout Tower 2F",
+      "family": [
+        "YAMASK",
+        "COFAGRIGUS"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "34",
+          "destination": "COFAGRIGUS"
+        }
+      ]
+    },
+    "COFAGRIGUS": {
+      "family_first_pilot_route": "Sprout Tower 2F",
+      "direct_pilot_route": null,
+      "family": [
+        "YAMASK",
+        "COFAGRIGUS"
+      ],
+      "evolutions": []
+    },
+    "LITWICK": {
+      "family_first_pilot_route": "Sprout Tower 3F",
+      "direct_pilot_route": "Sprout Tower 3F",
+      "family": [
+        "LITWICK",
+        "LAMPENT",
+        "CHANDELURE"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "41",
+          "destination": "LAMPENT"
+        }
+      ]
+    },
+    "LAMPENT": {
+      "family_first_pilot_route": "Sprout Tower 3F",
+      "direct_pilot_route": null,
+      "family": [
+        "LITWICK",
+        "LAMPENT",
+        "CHANDELURE"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_STONE",
+          "parameter": "ITEM_DUSK_STONE",
+          "destination": "CHANDELURE"
+        }
+      ]
+    },
+    "CHANDELURE": {
+      "family_first_pilot_route": "Sprout Tower 3F",
+      "direct_pilot_route": null,
+      "family": [
+        "LITWICK",
+        "LAMPENT",
+        "CHANDELURE"
+      ],
+      "evolutions": []
+    },
+    "ESPURR": {
+      "family_first_pilot_route": "Sprout Tower 3F",
+      "direct_pilot_route": "Sprout Tower 3F",
+      "family": [
+        "ESPURR",
+        "MEOWSTIC"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_MALE",
+          "parameter": "25",
+          "destination": "MEOWSTIC"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Violet City",
+          "method": "Grass"
+        }
+      ]
+    },
+    "MEOWSTIC": {
+      "family_first_pilot_route": "Sprout Tower 3F",
+      "direct_pilot_route": null,
+      "family": [
+        "ESPURR",
+        "MEOWSTIC"
+      ],
+      "evolutions": []
+    },
+    "DRIFLOON": {
+      "family_first_pilot_route": "Sprout Tower 3F",
+      "direct_pilot_route": "Sprout Tower 3F",
+      "family": [
+        "DRIFLOON",
+        "DRIFBLIM"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "28",
+          "destination": "DRIFBLIM"
+        }
+      ]
+    },
+    "DRIFBLIM": {
+      "family_first_pilot_route": "Sprout Tower 3F",
+      "direct_pilot_route": null,
+      "family": [
+        "DRIFLOON",
+        "DRIFBLIM"
+      ],
+      "evolutions": []
+    },
+    "CROAGUNK": {
+      "family_first_pilot_route": 32,
+      "direct_pilot_route": 32,
+      "family": [
+        "CROAGUNK",
+        "TOXICROAK"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "37",
+          "destination": "TOXICROAK"
+        }
+      ]
+    },
+    "TOXICROAK": {
+      "family_first_pilot_route": 32,
+      "direct_pilot_route": null,
+      "family": [
+        "CROAGUNK",
+        "TOXICROAK"
+      ],
+      "evolutions": []
+    },
+    "SHELLOS": {
+      "family_first_pilot_route": 32,
+      "direct_pilot_route": 32,
+      "family": [
+        "SHELLOS",
+        "GASTRODON"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "30",
+          "destination": "GASTRODON"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Route 32",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Route 32",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Cherrygrove City",
+          "method": "Grass"
+        }
+      ]
+    },
+    "GASTRODON": {
+      "family_first_pilot_route": 32,
+      "direct_pilot_route": null,
+      "family": [
+        "SHELLOS",
+        "GASTRODON"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Route 32",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "FLABEBE": {
+      "family_first_pilot_route": 32,
+      "direct_pilot_route": 32,
+      "family": [
+        "FLABEBE",
+        "FLOETTE",
+        "FLORGES"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "19",
+          "destination": "FLOETTE"
+        }
+      ]
+    },
+    "FLOETTE": {
+      "family_first_pilot_route": 32,
+      "direct_pilot_route": null,
+      "family": [
+        "FLABEBE",
+        "FLOETTE",
+        "FLORGES"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_STONE",
+          "parameter": "ITEM_SHINY_STONE",
+          "destination": "FLORGES"
+        }
+      ]
+    },
+    "FLORGES": {
+      "family_first_pilot_route": 32,
+      "direct_pilot_route": null,
+      "family": [
+        "FLABEBE",
+        "FLOETTE",
+        "FLORGES"
+      ],
+      "evolutions": []
+    },
+    "BUIZEL": {
+      "family_first_pilot_route": 32,
+      "direct_pilot_route": 32,
+      "family": [
+        "BUIZEL",
+        "FLOATZEL"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "26",
+          "destination": "FLOATZEL"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Route 32",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Route 32",
+          "method": "Good Rod"
+        }
+      ]
+    },
+    "FLOATZEL": {
+      "family_first_pilot_route": 32,
+      "direct_pilot_route": null,
+      "family": [
+        "BUIZEL",
+        "FLOATZEL"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Route 32",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "GROWLITHE": {
+      "family_first_pilot_route": 36,
+      "direct_pilot_route": 36,
+      "family": [
+        "GROWLITHE",
+        "ARCANINE"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_STONE",
+          "parameter": "ITEM_FIRE_STONE",
+          "destination": "ARCANINE"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Violet City",
+          "method": "Grass"
+        }
+      ]
+    },
+    "ARCANINE": {
+      "family_first_pilot_route": 36,
+      "direct_pilot_route": null,
+      "family": [
+        "GROWLITHE",
+        "ARCANINE"
+      ],
+      "evolutions": []
+    },
+    "VULPIX": {
+      "family_first_pilot_route": 36,
+      "direct_pilot_route": 36,
+      "family": [
+        "VULPIX",
+        "NINETALES"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_STONE",
+          "parameter": "ITEM_FIRE_STONE",
+          "destination": "NINETALES"
+        }
+      ]
+    },
+    "NINETALES": {
+      "family_first_pilot_route": 36,
+      "direct_pilot_route": null,
+      "family": [
+        "VULPIX",
+        "NINETALES"
+      ],
+      "evolutions": []
+    },
+    "STANTLER": {
+      "family_first_pilot_route": 36,
+      "direct_pilot_route": 36,
+      "family": [
+        "STANTLER"
+      ],
+      "evolutions": []
+    },
+    "SKIDDO": {
+      "family_first_pilot_route": 36,
+      "direct_pilot_route": 36,
+      "family": [
+        "SKIDDO",
+        "GOGOAT"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "32",
+          "destination": "GOGOAT"
+        }
+      ]
+    },
+    "GOGOAT": {
+      "family_first_pilot_route": 36,
+      "direct_pilot_route": null,
+      "family": [
+        "SKIDDO",
+        "GOGOAT"
+      ],
+      "evolutions": []
+    },
+    "SNUBBULL": {
+      "family_first_pilot_route": 36,
+      "direct_pilot_route": 36,
+      "family": [
+        "SNUBBULL",
+        "GRANBULL"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "23",
+          "destination": "GRANBULL"
+        }
+      ]
+    },
+    "GRANBULL": {
+      "family_first_pilot_route": 36,
+      "direct_pilot_route": null,
+      "family": [
+        "SNUBBULL",
+        "GRANBULL"
+      ],
+      "evolutions": []
+    },
+    "GIRAFARIG": {
+      "family_first_pilot_route": 36,
+      "direct_pilot_route": 36,
+      "family": [
+        "GIRAFARIG"
+      ],
+      "evolutions": []
+    },
+    "HELIOPTILE": {
+      "family_first_pilot_route": 36,
+      "direct_pilot_route": 36,
+      "family": [
+        "HELIOPTILE",
+        "HELIOLISK"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_STONE",
+          "parameter": "ITEM_SUN_STONE",
+          "destination": "HELIOLISK"
+        }
+      ]
+    },
+    "HELIOLISK": {
+      "family_first_pilot_route": 36,
+      "direct_pilot_route": null,
+      "family": [
+        "HELIOPTILE",
+        "HELIOLISK"
+      ],
+      "evolutions": []
+    },
+    "MAGIKARP": {
+      "family_first_pilot_route": "New Bark Town",
+      "direct_pilot_route": null,
+      "family": [
+        "MAGIKARP",
+        "GYARADOS"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "20",
+          "destination": "GYARADOS"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "New Bark Town",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Violet City",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Ruins of Alph",
+          "method": "Old Rod"
+        }
+      ]
+    },
+    "GYARADOS": {
+      "family_first_pilot_route": "New Bark Town",
+      "direct_pilot_route": null,
+      "family": [
+        "MAGIKARP",
+        "GYARADOS"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Violet City",
+          "method": "Super Rod"
+        },
+        {
+          "area": "Ruins of Alph",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "REMORAID": {
+      "family_first_pilot_route": "New Bark Town",
+      "direct_pilot_route": null,
+      "family": [
+        "REMORAID",
+        "OCTILLERY"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "25",
+          "destination": "OCTILLERY"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "New Bark Town",
+          "method": "Old Rod"
+        },
+        {
+          "area": "New Bark Town",
+          "method": "Good Rod"
+        }
+      ]
+    },
+    "OCTILLERY": {
+      "family_first_pilot_route": "New Bark Town",
+      "direct_pilot_route": null,
+      "family": [
+        "REMORAID",
+        "OCTILLERY"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "New Bark Town",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "TENTACOOL": {
+      "family_first_pilot_route": "New Bark Town",
+      "direct_pilot_route": null,
+      "family": [
+        "TENTACOOL",
+        "TENTACRUEL"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "30",
+          "destination": "TENTACRUEL"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "New Bark Town",
+          "method": "Old Rod"
+        },
+        {
+          "area": "New Bark Town",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Cherrygrove City",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Route 32",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Route 32",
+          "method": "Good/Super Rod (night)"
+        }
+      ]
+    },
+    "TENTACRUEL": {
+      "family_first_pilot_route": "New Bark Town",
+      "direct_pilot_route": null,
+      "family": [
+        "TENTACOOL",
+        "TENTACRUEL"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "New Bark Town",
+          "method": "Super Rod"
+        },
+        {
+          "area": "Route 32",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "FINNEON": {
+      "family_first_pilot_route": "New Bark Town",
+      "direct_pilot_route": null,
+      "family": [
+        "FINNEON",
+        "LUMINEON"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "31",
+          "destination": "LUMINEON"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "New Bark Town",
+          "method": "Old Rod"
+        },
+        {
+          "area": "New Bark Town",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Cherrygrove City",
+          "method": "Old Rod"
+        }
+      ]
+    },
+    "LUMINEON": {
+      "family_first_pilot_route": "New Bark Town",
+      "direct_pilot_route": null,
+      "family": [
+        "FINNEON",
+        "LUMINEON"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "New Bark Town",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "CHINCHOU": {
+      "family_first_pilot_route": "New Bark Town",
+      "direct_pilot_route": null,
+      "family": [
+        "CHINCHOU",
+        "LANTURN"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "27",
+          "destination": "LANTURN"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "New Bark Town",
+          "method": "Old Rod"
+        },
+        {
+          "area": "New Bark Town",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Route 32",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Route 32",
+          "method": "Good Rod"
+        }
+      ]
+    },
+    "LANTURN": {
+      "family_first_pilot_route": "New Bark Town",
+      "direct_pilot_route": null,
+      "family": [
+        "CHINCHOU",
+        "LANTURN"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "New Bark Town",
+          "method": "Super Rod"
+        },
+        {
+          "area": "Route 32",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "HORSEA": {
+      "family_first_pilot_route": "New Bark Town",
+      "direct_pilot_route": null,
+      "family": [
+        "HORSEA",
+        "SEADRA",
+        "KINGDRA"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "32",
+          "destination": "SEADRA"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "New Bark Town",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Cherrygrove City",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Cherrygrove City",
+          "method": "Good Rod"
+        }
+      ]
+    },
+    "SEADRA": {
+      "family_first_pilot_route": "New Bark Town",
+      "direct_pilot_route": null,
+      "family": [
+        "HORSEA",
+        "SEADRA",
+        "KINGDRA"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_TRADE_ITEM",
+          "parameter": "ITEM_DRAGON_SCALE",
+          "destination": "KINGDRA"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Cherrygrove City",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "KINGDRA": {
+      "family_first_pilot_route": "New Bark Town",
+      "direct_pilot_route": null,
+      "family": [
+        "HORSEA",
+        "SEADRA",
+        "KINGDRA"
+      ],
+      "evolutions": []
+    },
+    "CLAMPERL": {
+      "family_first_pilot_route": "New Bark Town",
+      "direct_pilot_route": null,
+      "family": [
+        "CLAMPERL",
+        "HUNTAIL",
+        "GOREBYSS"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_TRADE_ITEM",
+          "parameter": "ITEM_DEEP_SEA_TOOTH",
+          "destination": "HUNTAIL"
+        },
+        {
+          "method": "EVO_TRADE_ITEM",
+          "parameter": "ITEM_DEEP_SEA_SCALE",
+          "destination": "GOREBYSS"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "New Bark Town",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "HUNTAIL": {
+      "family_first_pilot_route": "New Bark Town",
+      "direct_pilot_route": null,
+      "family": [
+        "CLAMPERL",
+        "HUNTAIL",
+        "GOREBYSS"
+      ],
+      "evolutions": []
+    },
+    "GOREBYSS": {
+      "family_first_pilot_route": "New Bark Town",
+      "direct_pilot_route": null,
+      "family": [
+        "CLAMPERL",
+        "HUNTAIL",
+        "GOREBYSS"
+      ],
+      "evolutions": []
+    },
+    "SHELLDER": {
+      "family_first_pilot_route": "New Bark Town",
+      "direct_pilot_route": null,
+      "family": [
+        "SHELLDER",
+        "CLOYSTER"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_STONE",
+          "parameter": "ITEM_WATER_STONE",
+          "destination": "CLOYSTER"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "New Bark Town",
+          "method": "Good/Super Rod (night)"
+        },
+        {
+          "area": "Cherrygrove City",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Cherrygrove City",
+          "method": "Good Rod"
+        }
+      ]
+    },
+    "CLOYSTER": {
+      "family_first_pilot_route": "New Bark Town",
+      "direct_pilot_route": null,
+      "family": [
+        "SHELLDER",
+        "CLOYSTER"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Cherrygrove City",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "KRABBY": {
+      "family_first_pilot_route": "Cherrygrove City",
+      "direct_pilot_route": null,
+      "family": [
+        "KRABBY",
+        "KINGLER"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "28",
+          "destination": "KINGLER"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Cherrygrove City",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Cherrygrove City",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Route 32",
+          "method": "Rock Smash"
+        },
+        {
+          "area": "Cherrygrove City",
+          "method": "Grass"
+        }
+      ]
+    },
+    "KINGLER": {
+      "family_first_pilot_route": "Cherrygrove City",
+      "direct_pilot_route": null,
+      "family": [
+        "KRABBY",
+        "KINGLER"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Cherrygrove City",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "CORSOLA": {
+      "family_first_pilot_route": "Cherrygrove City",
+      "direct_pilot_route": null,
+      "family": [
+        "CORSOLA"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Cherrygrove City",
+          "method": "Good Rod"
+        }
+      ]
+    },
+    "SKRELP": {
+      "family_first_pilot_route": "Cherrygrove City",
+      "direct_pilot_route": null,
+      "family": [
+        "SKRELP",
+        "DRAGALGE"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "48",
+          "destination": "DRAGALGE"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Cherrygrove City",
+          "method": "Good Rod"
+        }
+      ]
+    },
+    "DRAGALGE": {
+      "family_first_pilot_route": "Cherrygrove City",
+      "direct_pilot_route": null,
+      "family": [
+        "SKRELP",
+        "DRAGALGE"
+      ],
+      "evolutions": []
+    },
+    "STARYU": {
+      "family_first_pilot_route": "Cherrygrove City",
+      "direct_pilot_route": null,
+      "family": [
+        "STARYU",
+        "STARMIE"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_STONE",
+          "parameter": "ITEM_WATER_STONE",
+          "destination": "STARMIE"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Cherrygrove City",
+          "method": "Good/Super Rod (night)"
+        }
+      ]
+    },
+    "STARMIE": {
+      "family_first_pilot_route": "Cherrygrove City",
+      "direct_pilot_route": null,
+      "family": [
+        "STARYU",
+        "STARMIE"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Cherrygrove City",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "RELICANTH": {
+      "family_first_pilot_route": "Cherrygrove City",
+      "direct_pilot_route": null,
+      "family": [
+        "RELICANTH"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Cherrygrove City",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "POLIWAG": {
+      "family_first_pilot_route": "Route 30",
+      "direct_pilot_route": null,
+      "family": [
+        "POLIWAG",
+        "POLIWHIRL",
+        "POLIWRATH",
+        "POLITOED"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "25",
+          "destination": "POLIWHIRL"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Route 30",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Route 30",
+          "method": "Good/Super Rod (night)"
+        },
+        {
+          "area": "Route 31",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Route 31",
+          "method": "Good/Super Rod (night)"
+        },
+        {
+          "area": "Violet City",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Violet City",
+          "method": "Good/Super Rod (night)"
+        },
+        {
+          "area": "Ruins of Alph",
+          "method": "Good/Super Rod (night)"
+        },
+        {
+          "area": "Route 45 (mountain river)",
+          "method": "Good/Super Rod (night)"
+        }
+      ]
+    },
+    "POLIWHIRL": {
+      "family_first_pilot_route": "Route 30",
+      "direct_pilot_route": null,
+      "family": [
+        "POLIWAG",
+        "POLIWHIRL",
+        "POLIWRATH",
+        "POLITOED"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_STONE",
+          "parameter": "ITEM_WATER_STONE",
+          "destination": "POLIWRATH"
+        },
+        {
+          "method": "EVO_TRADE_ITEM",
+          "parameter": "ITEM_KINGS_ROCK",
+          "destination": "POLITOED"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Route 30",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "POLIWRATH": {
+      "family_first_pilot_route": "Route 30",
+      "direct_pilot_route": null,
+      "family": [
+        "POLIWAG",
+        "POLIWHIRL",
+        "POLIWRATH",
+        "POLITOED"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Route 31",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "POLITOED": {
+      "family_first_pilot_route": "Route 30",
+      "direct_pilot_route": null,
+      "family": [
+        "POLIWAG",
+        "POLIWHIRL",
+        "POLIWRATH",
+        "POLITOED"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Ruins of Alph",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "GOLDEEN": {
+      "family_first_pilot_route": "Route 30",
+      "direct_pilot_route": null,
+      "family": [
+        "GOLDEEN",
+        "SEAKING"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "33",
+          "destination": "SEAKING"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Route 30",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Route 30",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Violet City",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Violet City",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Dark Cave (Route 31 entrance)",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Dark Cave (Route 31 entrance)",
+          "method": "Good/Super Rod (night)"
+        }
+      ]
+    },
+    "SEAKING": {
+      "family_first_pilot_route": "Route 30",
+      "direct_pilot_route": null,
+      "family": [
+        "GOLDEEN",
+        "SEAKING"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Route 30",
+          "method": "Super Rod"
+        },
+        {
+          "area": "Violet City",
+          "method": "Super Rod"
+        },
+        {
+          "area": "Dark Cave (Route 31 entrance)",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "SURSKIT": {
+      "family_first_pilot_route": "Route 30",
+      "direct_pilot_route": null,
+      "family": [
+        "SURSKIT",
+        "MASQUERAIN"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "22",
+          "destination": "MASQUERAIN"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Route 30",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Route 30",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Ruins of Alph",
+          "method": "Good Rod"
+        }
+      ]
+    },
+    "MASQUERAIN": {
+      "family_first_pilot_route": "Route 30",
+      "direct_pilot_route": null,
+      "family": [
+        "SURSKIT",
+        "MASQUERAIN"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Ruins of Alph",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "TYMPOLE": {
+      "family_first_pilot_route": "Route 30",
+      "direct_pilot_route": null,
+      "family": [
+        "TYMPOLE",
+        "PALPITOAD",
+        "SEISMITOAD"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "25",
+          "destination": "PALPITOAD"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Route 30",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Route 30",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Route 31",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Route 31",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Dark Cave (Route 31 entrance)",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Dark Cave (Route 31 entrance)",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Route 45 (mountain river)",
+          "method": "Good Rod"
+        }
+      ]
+    },
+    "PALPITOAD": {
+      "family_first_pilot_route": "Route 30",
+      "direct_pilot_route": null,
+      "family": [
+        "TYMPOLE",
+        "PALPITOAD",
+        "SEISMITOAD"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "36",
+          "destination": "SEISMITOAD"
+        }
+      ]
+    },
+    "SEISMITOAD": {
+      "family_first_pilot_route": "Route 30",
+      "direct_pilot_route": null,
+      "family": [
+        "TYMPOLE",
+        "PALPITOAD",
+        "SEISMITOAD"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Route 30",
+          "method": "Super Rod"
+        },
+        {
+          "area": "Route 31",
+          "method": "Super Rod"
+        },
+        {
+          "area": "Dark Cave (Route 31 entrance)",
+          "method": "Super Rod"
+        },
+        {
+          "area": "Route 45 (mountain river)",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "CORPHISH": {
+      "family_first_pilot_route": "Route 31",
+      "direct_pilot_route": null,
+      "family": [
+        "CORPHISH",
+        "CRAWDAUNT"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "30",
+          "destination": "CRAWDAUNT"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Route 31",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Route 31",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Dark Cave (Route 31 entrance)",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Dark Cave (Route 31 entrance)",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Ruins of Alph",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Ruins of Alph",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Route 45 (mountain river)",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Route 45 (mountain river)",
+          "method": "Good Rod"
+        }
+      ]
+    },
+    "CRAWDAUNT": {
+      "family_first_pilot_route": "Route 31",
+      "direct_pilot_route": null,
+      "family": [
+        "CORPHISH",
+        "CRAWDAUNT"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Route 31",
+          "method": "Super Rod"
+        },
+        {
+          "area": "Dark Cave (Route 31 entrance)",
+          "method": "Super Rod"
+        },
+        {
+          "area": "Ruins of Alph",
+          "method": "Super Rod"
+        },
+        {
+          "area": "Route 45 (mountain river)",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "BARBOACH": {
+      "family_first_pilot_route": "Route 31",
+      "direct_pilot_route": null,
+      "family": [
+        "BARBOACH",
+        "WHISCASH"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "30",
+          "destination": "WHISCASH"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Route 31",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Route 31",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Dark Cave (Route 31 entrance)",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Dark Cave (Route 31 entrance)",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Ruins of Alph",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Ruins of Alph",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Route 45 (mountain river)",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Route 45 (mountain river)",
+          "method": "Good Rod"
+        }
+      ]
+    },
+    "WHISCASH": {
+      "family_first_pilot_route": "Route 31",
+      "direct_pilot_route": null,
+      "family": [
+        "BARBOACH",
+        "WHISCASH"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Dark Cave (Route 31 entrance)",
+          "method": "Super Rod"
+        },
+        {
+          "area": "Route 45 (mountain river)",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "BASCULIN": {
+      "family_first_pilot_route": "Route 31",
+      "direct_pilot_route": null,
+      "family": [
+        "BASCULIN"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Route 31",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Route 31",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Route 31",
+          "method": "Super Rod"
+        },
+        {
+          "area": "Dark Cave (Route 31 entrance)",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Route 45 (mountain river)",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Route 45 (mountain river)",
+          "method": "Good Rod"
+        }
+      ]
+    },
+    "CARVANHA": {
+      "family_first_pilot_route": "Route 31",
+      "direct_pilot_route": null,
+      "family": [
+        "CARVANHA",
+        "SHARPEDO"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "30",
+          "destination": "SHARPEDO"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Route 31",
+          "method": "Good Rod"
+        }
+      ]
+    },
+    "SHARPEDO": {
+      "family_first_pilot_route": "Route 31",
+      "direct_pilot_route": null,
+      "family": [
+        "CARVANHA",
+        "SHARPEDO"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Route 31",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "FEEBAS": {
+      "family_first_pilot_route": "Violet City",
+      "direct_pilot_route": null,
+      "family": [
+        "FEEBAS",
+        "MILOTIC"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_BEAUTY",
+          "parameter": "170",
+          "destination": "MILOTIC"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Violet City",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Violet City",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Ruins of Alph",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Ruins of Alph",
+          "method": "Good Rod"
+        }
+      ]
+    },
+    "MILOTIC": {
+      "family_first_pilot_route": "Violet City",
+      "direct_pilot_route": null,
+      "family": [
+        "FEEBAS",
+        "MILOTIC"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Violet City",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "AZURILL": {
+      "family_first_pilot_route": "Violet City",
+      "direct_pilot_route": null,
+      "family": [
+        "AZURILL",
+        "MARILL",
+        "AZUMARILL"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_FRIENDSHIP",
+          "parameter": "0",
+          "destination": "MARILL"
+        }
+      ]
+    },
+    "MARILL": {
+      "family_first_pilot_route": "Violet City",
+      "direct_pilot_route": null,
+      "family": [
+        "AZURILL",
+        "MARILL",
+        "AZUMARILL"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "18",
+          "destination": "AZUMARILL"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Violet City",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Route 45 (mountain river)",
+          "method": "Old Rod"
+        }
+      ]
+    },
+    "AZUMARILL": {
+      "family_first_pilot_route": "Violet City",
+      "direct_pilot_route": null,
+      "family": [
+        "AZURILL",
+        "MARILL",
+        "AZUMARILL"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Violet City",
+          "method": "Super Rod"
+        },
+        {
+          "area": "Route 45 (mountain river)",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "QWILFISH": {
+      "family_first_pilot_route": "Route 32",
+      "direct_pilot_route": null,
+      "family": [
+        "QWILFISH"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Route 32",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Route 32",
+          "method": "Good Rod"
+        }
+      ]
+    },
+    "CLAUNCHER": {
+      "family_first_pilot_route": "Route 32",
+      "direct_pilot_route": null,
+      "family": [
+        "CLAUNCHER",
+        "CLAWITZER"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "37",
+          "destination": "CLAWITZER"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Route 32",
+          "method": "Good Rod"
+        }
+      ]
+    },
+    "CLAWITZER": {
+      "family_first_pilot_route": "Route 32",
+      "direct_pilot_route": null,
+      "family": [
+        "CLAUNCHER",
+        "CLAWITZER"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Route 32",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "BINACLE": {
+      "family_first_pilot_route": "Route 32",
+      "direct_pilot_route": null,
+      "family": [
+        "BINACLE",
+        "BARBARACLE"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "39",
+          "destination": "BARBARACLE"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Route 32",
+          "method": "Rock Smash"
+        },
+        {
+          "area": "Cianwood City",
+          "method": "Rock Smash"
+        },
+        {
+          "area": "Cherrygrove City",
+          "method": "Grass"
+        }
+      ]
+    },
+    "BARBARACLE": {
+      "family_first_pilot_route": "Route 32",
+      "direct_pilot_route": null,
+      "family": [
+        "BINACLE",
+        "BARBARACLE"
+      ],
+      "evolutions": []
+    },
+    "SHUCKLE": {
+      "family_first_pilot_route": "Cianwood City",
+      "direct_pilot_route": null,
+      "family": [
+        "SHUCKLE"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Cianwood City",
+          "method": "Rock Smash"
+        }
+      ]
+    },
+    "CARBINK": {
+      "family_first_pilot_route": "Cliff Cave",
+      "direct_pilot_route": null,
+      "family": [
+        "CARBINK"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Cliff Cave",
+          "method": "Rock Smash"
+        }
+      ]
+    },
+    "STUNFISK": {
+      "family_first_pilot_route": "Route 45 (mountain river)",
+      "direct_pilot_route": null,
+      "family": [
+        "STUNFISK"
+      ],
+      "evolutions": [],
+      "additional_direct_sources": [
+        {
+          "area": "Route 45 (mountain river)",
+          "method": "Old Rod"
+        },
+        {
+          "area": "Route 45 (mountain river)",
+          "method": "Good Rod"
+        },
+        {
+          "area": "Route 45 (mountain river)",
+          "method": "Super Rod"
+        }
+      ]
+    },
+    "AXEW": {
+      "family_first_pilot_route": "Route 46 (high ledge)",
+      "direct_pilot_route": null,
+      "family": [
+        "AXEW",
+        "FRAXURE",
+        "HAXORUS"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "38",
+          "destination": "FRAXURE"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Route 46 (high ledge)",
+          "method": "Static encounter (Rock Climb; Plain Badge)"
+        }
+      ]
+    },
+    "FRAXURE": {
+      "family_first_pilot_route": "Route 46 (high ledge)",
+      "direct_pilot_route": null,
+      "family": [
+        "AXEW",
+        "FRAXURE",
+        "HAXORUS"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "48",
+          "destination": "HAXORUS"
+        }
+      ]
+    },
+    "HAXORUS": {
+      "family_first_pilot_route": "Route 46 (high ledge)",
+      "direct_pilot_route": null,
+      "family": [
+        "AXEW",
+        "FRAXURE",
+        "HAXORUS"
+      ],
+      "evolutions": []
+    },
+    "CRABRAWLER": {
+      "family_first_pilot_route": "Cherrygrove City",
+      "direct_pilot_route": null,
+      "family": [
+        "CRABRAWLER",
+        "CRABOMINABLE"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_STONE",
+          "parameter": "ITEM_ICE_STONE",
+          "destination": "CRABOMINABLE"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Cherrygrove City",
+          "method": "Grass"
+        }
+      ]
+    },
+    "CRABOMINABLE": {
+      "family_first_pilot_route": "Cherrygrove City",
+      "direct_pilot_route": null,
+      "family": [
+        "CRABRAWLER",
+        "CRABOMINABLE"
+      ],
+      "evolutions": []
+    },
+    "WIMPOD": {
+      "family_first_pilot_route": "Cherrygrove City",
+      "direct_pilot_route": null,
+      "family": [
+        "WIMPOD",
+        "GOLISOPOD"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "30",
+          "destination": "GOLISOPOD"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Cherrygrove City",
+          "method": "Grass"
+        }
+      ]
+    },
+    "GOLISOPOD": {
+      "family_first_pilot_route": "Cherrygrove City",
+      "direct_pilot_route": null,
+      "family": [
+        "WIMPOD",
+        "GOLISOPOD"
+      ],
+      "evolutions": []
+    },
+    "SANDYGAST": {
+      "family_first_pilot_route": "Cherrygrove City",
+      "direct_pilot_route": null,
+      "family": [
+        "SANDYGAST",
+        "PALOSSAND"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "42",
+          "destination": "PALOSSAND"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Cherrygrove City",
+          "method": "Grass"
+        }
+      ]
+    },
+    "PALOSSAND": {
+      "family_first_pilot_route": "Cherrygrove City",
+      "direct_pilot_route": null,
+      "family": [
+        "SANDYGAST",
+        "PALOSSAND"
+      ],
+      "evolutions": []
+    },
+    "PURRLOIN": {
+      "family_first_pilot_route": "Violet City",
+      "direct_pilot_route": null,
+      "family": [
+        "PURRLOIN",
+        "LIEPARD"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "20",
+          "destination": "LIEPARD"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Violet City",
+          "method": "Grass"
+        }
+      ]
+    },
+    "LIEPARD": {
+      "family_first_pilot_route": "Violet City",
+      "direct_pilot_route": null,
+      "family": [
+        "PURRLOIN",
+        "LIEPARD"
+      ],
+      "evolutions": []
+    },
+    "PIDOVE": {
+      "family_first_pilot_route": "Violet City",
+      "direct_pilot_route": null,
+      "family": [
+        "PIDOVE",
+        "TRANQUILL",
+        "UNFEZANT"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "21",
+          "destination": "TRANQUILL"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Violet City",
+          "method": "Grass"
+        }
+      ]
+    },
+    "TRANQUILL": {
+      "family_first_pilot_route": "Violet City",
+      "direct_pilot_route": null,
+      "family": [
+        "PIDOVE",
+        "TRANQUILL",
+        "UNFEZANT"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_MALE",
+          "parameter": "32",
+          "destination": "UNFEZANT"
+        }
+      ]
+    },
+    "UNFEZANT": {
+      "family_first_pilot_route": "Violet City",
+      "direct_pilot_route": null,
+      "family": [
+        "PIDOVE",
+        "TRANQUILL",
+        "UNFEZANT"
+      ],
+      "evolutions": []
+    },
+    "MEOWTH": {
+      "family_first_pilot_route": "Violet City",
+      "direct_pilot_route": null,
+      "family": [
+        "MEOWTH",
+        "PERSIAN"
+      ],
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "28",
+          "destination": "PERSIAN"
+        }
+      ],
+      "additional_direct_sources": [
+        {
+          "area": "Violet City",
+          "method": "Grass"
+        }
+      ]
+    },
+    "PERSIAN": {
+      "family_first_pilot_route": "Violet City",
+      "direct_pilot_route": null,
+      "family": [
+        "MEOWTH",
+        "PERSIAN"
+      ],
+      "evolutions": []
+    }
+  }
+}

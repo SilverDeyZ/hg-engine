@@ -2,6 +2,8 @@
 
 ROMNAME = rom.nds
 BUILDROM = test.nds
+# Pack the source-built terrain first; then apply validated Tide Cave metadata.
+PRE_TIDE_ROM = $(BUILDROM).pre-tide.nds
 
 define n
 
@@ -144,6 +146,8 @@ BUILD := build
 BUILD_NARC := $(BUILD)/narc
 BASE := base
 FILESYS := $(BASE)/root
+# PDSMS-MCP P0.2 (72bde35d) provides source-first native terrain editing.
+PDSMS_MCP_PYTHON ?= ../../PDSMS-MCP/.venv/bin/python
 
 LINK = $(BUILD)/linked.o
 OUTPUT = $(BUILD)/output.bin
@@ -374,14 +378,28 @@ all: $(OUTPUT) $(OVERLAY_OUTPUTS) $(TOOLS) $(BASE)/arm9.bin
 # TODO: find a convenient way to not have this be a separate $(MAKE)
 	$(MAKE) move_narc
 	$(ARMIPS) armips/global.s $(ARMIPS_FLAGS)
+	$(PYTHON) scripts/pkhg_re/patch_bridge_fishing.py $(BASE)/arm9.bin offsets.ini
+	$(PDSMS_MCP_PYTHON) scripts/pkhg_re/patch_cherrygrove_grass.py $(FILESYS)/a/0/6/5 $(FILESYS)/a/0/4/4
+	$(PDSMS_MCP_PYTHON) scripts/pkhg_re/patch_violet_grass_r10.py $(FILESYS)/a/0/6/5 $(FILESYS)/a/0/4/4 --base-rom $(ROMNAME)
+	$(PDSMS_MCP_PYTHON) scripts/pkhg_re/tide_cave_geometry.py $(FILESYS)/a/0/6/5 $(FILESYS)/a/0/4/4
 	$(NARCHIVE) create $(FILESYS)/a/0/2/8 $(BUILD)/a028/ -nf
 	@echo "Making ROM..."
 ifeq ($(ROM_TOOL),$(DSROM))
-	$(DSROM_BRIDGE) pack --rom $(BUILDROM)
+	$(DSROM_BRIDGE) pack --rom $(PRE_TIDE_ROM)
 else
-	$(NDSTOOL) -c $(BUILDROM) -9 $(BASE)/arm9.bin -7 $(BASE)/arm7.bin -y9 $(BASE)/overarm9.bin -y7 $(BASE)/overarm7.bin -d $(FILESYS) -y $(BASE)/overlay -t $(BASE)/banner.bin -h $(BASE)/header.bin
+	$(NDSTOOL) -c $(PRE_TIDE_ROM) -9 $(BASE)/arm9.bin -7 $(BASE)/arm7.bin -y9 $(BASE)/overarm9.bin -y7 $(BASE)/overarm7.bin -d $(FILESYS) -y $(BASE)/overlay -t $(BASE)/banner.bin -h $(BASE)/header.bin
 endif
+	$(MAKE) r10_finalize
 	@echo "Done.  See output $(BUILDROM)."
+
+
+.PHONY: r10_finalize
+r10_finalize:
+	@# Use a fresh metadata output path so a failed validation cannot replace a playable build.
+	@set -e; stage=$$(mktemp -d "$$(dirname "$(BUILDROM)")/.r10-stage.XXXXXX"); \
+	  base_sha=$$(sha256sum "$(PRE_TIDE_ROM)" | cut -d' ' -f1); \
+	  $(PYTHON) scripts/pkhg_re/tide_cave/integrate_tide_cave.py --base "$(PRE_TIDE_ROM)" --expected-base-sha "$$base_sha" --out "$$stage/candidate.nds" --msgenc "$(MSGENC)" --charmap charmap.txt; \
+	  mv "$$stage/candidate.nds" "$(BUILDROM)"; mv "$$stage/candidate.json" "$(BUILDROM).tide.json"; rmdir "$$stage"
 
 
 ####################### Restore clean base ################
@@ -415,6 +433,8 @@ CODE_ADDON_ARTIFACTS := $(wildcard $(BUILD)/a028/9_*) $(wildcard $(BUILD)/a028/8
 CODE_ADDON_ARTIFACTS := $(filter-out $(BUILD)/a028/8_1 $(BUILD)/a028/8_2 $(BUILD)/a028/8_3 $(BUILD)/a028/8_4 $(BUILD)/a028/8_5 $(BUILD)/a028/8_6, $(CODE_ADDON_ARTIFACTS))
 
 move_narc: $(NARC_FILES)
+	$(PYTHON) scripts/pkhg_re/patch_violet_trade.py $(FILESYS)/a/1/1/2
+	$(PYTHON) scripts/pkhg_re/patch_route30_phonebook.py $(FILESYS)/tel/pmtel_book.dat
 ifneq ($(strip $(ZONE_EVENT_OBJS)),)
 	@echo "zone events:"
 	cp $(ZONE_EVENT_NARC) $(ZONE_EVENT_TARGET)

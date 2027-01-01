@@ -1,0 +1,19 @@
+{
+  "old_rom_sha256": "1e5ae909c795fd69a7056563c33fe06f33886ac8409136e9ae4a94afa0c25de6",
+  "new_rom_sha256": "af092eaea8a592f68c522b497adac8fa7ef140b9acb2c857c55368ff814846b6",
+  "new_rom_crc32": "488C5EA1",
+  "all_files_compared": 538,
+  "metadata_differences": [],
+  "filenames_equal": true,
+  "changes": [
+    {
+      "file_id": 210,
+      "name": "a/0/5/6",
+      "members": [
+        43
+      ],
+      "old_sha256": "5fb2c2572c3f8e8759587afed74f3ab9de43b60e00eb14b048584d591ac8481d",
+      "new_sha256": "e36e042823b7c8883556049a16a6556f8b53f9891a1c80872b80b722a86a6fb4"
+    }
+  ]
+}

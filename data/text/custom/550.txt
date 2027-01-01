@@ -1,0 +1,34 @@
+You’re a rookie Trainer, aren’t you?\nI can tell by that look in your eyes!\rA little advice from an old Trainer:\nexplore the rivers and the sea, too!
+Ohh... I’m sorry.\nI forgot that you weren’t wearing the\fRunning Shoes!\rI’ll try to go as slow as possible, so\ntry keeping up!\r
+This is a Pokémon Center. They heal\nyour Pokémon in no time at all.\rYou’ll be relying on them a lot, so\nyou better learn about them.\r
+This is a Pokémon Mart.\nThey sell Poké Balls for catching wild\fPokémon and other useful items.\r
+Route 30 is out this way.\rTrainers will be battling their\nPokémon there.\rIf you go a little farther,\nyou’ll see Mr. Pokémon’s House.\r
+This is the sea, as you can see.\rSome Pokémon are found only in water.\r
+Here...\nIt’s my house!\rFor your effort keeping up with me,\nI’ll give you my Running Shoes!\fThey’re still warm!\r...\n...\rGot you, didn’t I?\nDon’t worry, these are brand new!\r
+{STRVAR_1 3, 0, 0} received\nthe Running Shoes from the Guide Gent!
+The instructions read,\n“Touch the Sprint Button on the\fTouch Screen to sprint.”\rIt also says,\n“Hold the B Button down to sprint.”\r
+Ah, there you are!\nI forgot to give you something.\rLet me get you ready for the road.
+The Guide Gent loaded the Map Card\non {STRVAR_1 3, 0, 0}’s Pokégear!
+{STRVAR_1 3, 0, 0}’s Pokégear\ncan now show the Town Map!
+Select the Pokégear on the\nTouch Screen and then select\fthe Town Map icon.\rYou’ll see the map of the region\nyou’re currently in!\rThe Pokégear becomes more useful as\nyou add Cards.\rI wish you luck on your journey!\r
+...\rYou got a Pokémon at the Lab.\nWhat a waste.\rThat’s a Pokémon that’s too good for\na wimp like you.\r...\nDon’t you get what I’m saying?\rWell, I too have a good Pokémon.\nI’ll show you what I mean!\r
+...\rDo you want to know who I am?\n...\rI’m going to be the world’s greatest\nPokémon Trainer.\r
+Give it back!\nThat’s my Trainer Card!\rOh no!\nYou saw my name...\r
+The Guide Gent lives in the house\nby the sign, west of the entrance.\rHe knows a lot about Johto.
+I grow flowers near my house.\nPokémon like our patch of grass, too.\rI hope this city stays so peaceful.
+Mr. Pokémon’s house is still farther\nup ahead.\rRunning Shoes will get you there\nquickly, but watch the tall grass!\rWhen you run, the noise will\nattract Pokémon and Trainers.
+The sea here is so peaceful.\nOlivine’s harbor is much busier.\rWhenever I travel inland,\nI miss the smell of the sea.
+A Pokémon I caught had an item.\nI think it’s Mystic Water.\rI don’t need it, so do you want it?\r
+Back to fishing for me, then.
+You don’t have room for this.
+Cherrygrove City\nThe City of Fragrant Flowers
+Guide Gent’s House\nFull-of-Energy, High-Speed Old Man
+Here! Take this Old Rod.\nI used to fish all over Johto.
+My house is just over there.\nI wish you luck on your journey!
+Your Bag is full.\nCome see me at my house later.
+You obtained the Old Rod!
+I heard Basculin bite on Route 31.\nWould you show me one someday?\rI’ve never seen one up close!
+Well, would you look at that!\nYou have a Basculin!\rLet me give you something for\nyour next fishing trip.
+You received 5 Net Balls!
+Your Bag is full.\nCome back when you have room.
+Thanks for showing me that Basculin.\nGood luck with your next catch!

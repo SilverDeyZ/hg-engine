@@ -1,0 +1,122 @@
+{
+  "drops": [
+    {
+      "event": 30,
+      "map": "R29",
+      "object": 11,
+      "flag": 1046,
+      "item": 4,
+      "item_name": "POKE_BALL",
+      "std": 7004,
+      "position": [
+        636,
+        405
+      ]
+    },
+    {
+      "event": 30,
+      "map": "R29",
+      "object": 12,
+      "flag": 1047,
+      "item": 155,
+      "item_name": "ORAN_BERRY",
+      "std": 7015,
+      "position": [
+        594,
+        391
+      ]
+    },
+    {
+      "event": 64,
+      "map": "T21",
+      "object": 6,
+      "flag": 1048,
+      "item": 22,
+      "item_name": "PARALYZE_HEAL",
+      "std": 7007,
+      "position": [
+        543,
+        405
+      ]
+    },
+    {
+      "event": 31,
+      "map": "R30",
+      "object": 15,
+      "flag": 1049,
+      "item": 151,
+      "item_name": "PECHA_BERRY",
+      "std": 7016,
+      "position": [
+        554,
+        360
+      ]
+    },
+    {
+      "event": 31,
+      "map": "R30",
+      "object": 16,
+      "flag": 1050,
+      "item": 79,
+      "item_name": "REPEL",
+      "std": 7029,
+      "position": [
+        548,
+        317
+      ]
+    },
+    {
+      "event": 32,
+      "map": "R31",
+      "object": 9,
+      "flag": 1051,
+      "item": 3,
+      "item_name": "GREAT_BALL",
+      "std": 7030,
+      "position": [
+        523,
+        274
+      ]
+    },
+    {
+      "event": 32,
+      "map": "R31",
+      "object": 10,
+      "flag": 1052,
+      "item": 78,
+      "item_name": "ESCAPE_ROPE",
+      "std": 7010,
+      "position": [
+        562,
+        272
+      ]
+    },
+    {
+      "event": 70,
+      "map": "T22",
+      "object": 13,
+      "flag": 1053,
+      "item": 26,
+      "item_name": "SUPER_POTION",
+      "std": 7041,
+      "position": [
+        466,
+        275
+      ]
+    }
+  ],
+  "scientist": {
+    "event": 153,
+    "map": "T22PC0101",
+    "object": 10,
+    "sprite": 338,
+    "script": 7,
+    "entry": 6,
+    "flag": 1054,
+    "item": 216,
+    "position": [
+      5,
+      18
+    ]
+  }
+}

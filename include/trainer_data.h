@@ -67,6 +67,10 @@ typedef uint32_t u32;
 // standard flags for expert trainer AI
 #define F_TRAINER_EXPERT_AI (F_PRIORITIZE_SUPER_EFFECTIVE | F_EVALUATE_ATTACKS | F_EXPERT_ATTACKS)
 
+// pkHG-Re repeatable Trainer School battle IDs.
+#define PKHG_TRAINER_AUDINO_FIRST 738
+#define PKHG_TRAINER_AUDINO_LAST  746
+
 #define SINGLE_BATTLE            0
 #define DOUBLE_BATTLE            2
 #define NO_PARTNER_DOUBLE_BATTLE 3

@@ -1,0 +1,94 @@
+{
+  "map": "Cherrygrove City",
+  "header": 67,
+  "matrix": 0,
+  "bank": 2,
+  "id": "ENCDATA_T21_CHERRYGROVE_CITY",
+  "walk_rate": 25,
+  "weights": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    5,
+    5,
+    5,
+    5
+  ],
+  "levels": [
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5
+  ],
+  "slots": [
+    "KRABBY",
+    "KRABBY",
+    "CRABRAWLER",
+    "CRABRAWLER",
+    "SHELLOS",
+    "SHELLOS",
+    "BINACLE",
+    "BINACLE",
+    "WIMPOD",
+    "WIMPOD",
+    "SANDYGAST",
+    "SANDYGAST"
+  ],
+  "radio": [
+    "CRABRAWLER",
+    "SHELLOS"
+  ],
+  "approved_distribution": {
+    "KRABBY": 20,
+    "CRABRAWLER": 20,
+    "SHELLOS": 20,
+    "BINACLE": 20,
+    "WIMPOD": 10,
+    "SANDYGAST": 10
+  },
+  "gen7_family_species": [
+    "CRABRAWLER",
+    "CRABOMINABLE",
+    "WIMPOD",
+    "GOLISOPOD",
+    "SANDYGAST",
+    "PALOSSAND"
+  ],
+  "terrain": {
+    "archive": "a/0/6/5",
+    "member": 5,
+    "local_rect": [
+      2,
+      20,
+      4,
+      21
+    ],
+    "world_rect": [
+      546,
+      404,
+      548,
+      405
+    ],
+    "height_model": 16,
+    "tileset_archive": "a/0/4/4",
+    "tileset_member": 2,
+    "tex_sha256": "bfecfce0640b92a69c32fe4339cafc5a77a088a668a66f67b12e6be8cf727de1",
+    "before_sha256": "5a1d9f2c4916b66a818537ca2a33f738e5ca3e2f29a5d865efb703c03e2f0544",
+    "after_sha256": "aba8f1b3b18fae32118c393f0d9289a3c7e8a5c8643641f825c28d7f3db2ab70",
+    "pdsms_commit": "72bde35daf0d34b0cf1dedbacdb0ce9c0ee46a66",
+    "pdsms_tree": "6b1ea9a829b2f4ce6f148c74349635dd252d71a6"
+  }
+}

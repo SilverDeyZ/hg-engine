@@ -15,7 +15,19 @@ u32 LONG_CALL GetLevelCap(void)
 #ifdef IMPLEMENT_LEVEL_CAP
     u32 levelCap = GetScriptVar(LEVEL_CAP_VARIABLE);
     if (levelCap > 100 || levelCap == 0) {
-        levelCap = 100;
+        // pkHG-Re: deterministic chapter cap from actual badge count.
+        // This provides a valid initial cap even on a newly-created save.
+        static const u8 johtoCaps[] = { 15, 22, 28, 36, 42, 47, 52, 58, 65 };
+        struct PlayerProfile *profile = Sav2_PlayerData_GetProfileAddr(SaveBlock2_get());
+        u32 badges = 0;
+        for (s32 i = 0; i < 16; i++) {
+            if (PlayerProfile_TestBadgeFlag(profile, i)) {
+                badges++;
+            }
+        }
+        // The Kanto progression will be specified separately; do not trap
+        // players there with a Johto cap. A valid script override still wins.
+        levelCap = (badges < sizeof(johtoCaps)) ? johtoCaps[badges] : 100;
     }
     return levelCap;
 #else

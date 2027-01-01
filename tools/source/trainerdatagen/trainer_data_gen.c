@@ -179,7 +179,15 @@ static void WriteTrainerHeaderMember(const char *dir, int index, const TrainerDa
     for (i = 0; i < 4; i++) {
         WriteLe16(&data[0x04 + (i * 2)], entry->data.items[i]);
     }
-    WriteLe32(&data[0x0C], entry->data.aiFlags);
+    /* pkHG-Re: every real trainer receives Red's expert AI baseline.
+     * Keep supplemental behavior flags (weather, partner, status, etc.).
+     * The empty ID 0 and repeatable non-hostile Audino practice are exempt.
+     * Applying this at serialization also covers future trainer records. */
+    uint32_t aiFlags = entry->data.aiFlags;
+    if (partyCount > 0 && (index < PKHG_TRAINER_AUDINO_FIRST || index > PKHG_TRAINER_AUDINO_LAST)) {
+        aiFlags |= F_TRAINER_EXPERT_AI;
+    }
+    WriteLe32(&data[0x0C], aiFlags);
     WriteLe32(&data[0x10], entry->data.battleType);
 
     if (fwrite(data, sizeof(data), 1, file) != 1) {

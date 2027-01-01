@@ -828,6 +828,7 @@ AddTextPrinterParameterizedWithColor = 0x020200FC | 1;
 PrintItemSlotQuantity = 0x021FF66C | 1;
 
 PlayerProfile_TestBadgeFlag = 0x02028F98 | 1;
+PkHG_NativeFlagAction = 0x020665B4 | 1;
 InitMartUI = 0x02256D34 | 1;
 
 sBattleBgProfileTable = 0x0226E70C;
@@ -930,3 +931,5 @@ sub_0207294C = 0x0207294C | 1;
 sub_02017068 = 0x02017068 | 1;
 MapObjectManager_RestoreFromSave = 0x0205E648 | 1;
 Save_MapObjects_Get = 0x0203B9D0 | 1;
+/* Original water-metatile predicate; only the fishing callsite is redirected. */
+PkHG_NativeWaterBehavior = 0x0205B778 | 1;

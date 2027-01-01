@@ -1,0 +1,105 @@
+{
+  "map": "Violet City",
+  "header": 73,
+  "matrix": 0,
+  "bank": 5,
+  "id": "ENCDATA_T22_VIOLET_CITY",
+  "walk_rate": 25,
+  "weights": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    5,
+    5,
+    5,
+    5
+  ],
+  "levels": [
+    13,
+    14,
+    13,
+    14,
+    14,
+    15,
+    13,
+    14,
+    15,
+    16,
+    15,
+    16
+  ],
+  "slots": [
+    "PURRLOIN",
+    "PURRLOIN",
+    "PIDOVE",
+    "PIDOVE",
+    "GROWLITHE",
+    "GROWLITHE",
+    "MEOWTH",
+    "MEOWTH",
+    "ESPURR",
+    "ESPURR",
+    "NATU",
+    "NATU"
+  ],
+  "radio": [
+    "PIDOVE",
+    "GROWLITHE"
+  ],
+  "approved_distribution": {
+    "PURRLOIN": 20,
+    "PIDOVE": 20,
+    "GROWLITHE": 20,
+    "MEOWTH": 20,
+    "ESPURR": 10,
+    "NATU": 10
+  },
+  "terrain": {
+    "archive": "a/0/6/5",
+    "member": 24,
+    "tileset_archive": "a/0/4/4",
+    "tileset_member": 3,
+    "before_sha256": "ce15590d77c1231d1d46de1e22fbdeb6f2522f886649b0dc96684d350abce3cc",
+    "after_sha256": "39a6535b375bdf918cedb689ac730e6e8ede30393696ec6f2afaabcf10c3f8e2",
+    "tex_sha256": "f72db12119d1dc86ea911ff90f9e0cbfa1f1ffe499e00cc2429975b3dd082d14",
+    "local_rect": [
+      26,
+      3,
+      28,
+      4
+    ],
+    "world_rect": [
+      506,
+      259,
+      508,
+      260
+    ],
+    "clearing_rect": [
+      506,
+      258,
+      509,
+      261
+    ],
+    "extra_lawn": [
+      505,
+      261
+    ],
+    "rock_event": [
+      9,
+      503,
+      261
+    ],
+    "hidden_item": [
+      8003,
+      505,
+      254
+    ],
+    "height_model": 48,
+    "pdsms_commit": "72bde35daf0d34b0cf1dedbacdb0ce9c0ee46a66"
+  }
+}

@@ -10,6 +10,9 @@
 .include "armips/asm/trainers.s" // code for fixing the trainer ai accessing move data
 .include "armips/asm/cries.s" // code for remapping species to the file in the sdat
 .include "armips/asm/user_config.s" // user configurable code
+.include "armips/asm/pkhg_re_encounter_rates.s" // pkHG-Re wild encounter slot weights
+.include "armips/asm/pkhg_re_field_hms.s" // pkHG-Re badge-only field HMs
+.include "armips/asm/pkhg_re_eggs.s" // pkHG-Re accelerated egg hatch cycles
 .include "armips/asm/levelup.s" // change the level up moves to be (u16 level, u16 move) + expand learnset to MAX_LEVELUP_MOVES (from armips/include/config.s)
 .include "armips/asm/pokedex.s" // code for pokedex expansion, including expanding the save
 .include "armips/asm/overworlds.s" // code for overworlds, specifically repointing gOWTagToFileNum and making dimorphism a byte instead of a halfword.

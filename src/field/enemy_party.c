@@ -481,28 +481,42 @@ void LONG_CALL SetupAndStartTutorialBattle(TaskManager *taskManager)
 {
     struct BattleSetup *setup = BattleSetup_New_Tutorial(11, taskManager->fieldSystem);
 
-    struct PartyPokemon *marill = Party_GetMonByIndex(setup->party[BATTLER_PLAYER], 0);
+    struct PartyPokemon *dedenne = Party_GetMonByIndex(setup->party[BATTLER_PLAYER], 0);
+
+    // The vanilla constructor (02051AAC) creates a Lv5 Marill in slot0.
+    // Replace that temporary demo mon only, never the player's real party.
+    // Reuse the original attack to avoid strengthening the scripted Tackle;
+    // the tutorial forces accuracy and the subsequent capture to succeed.
+    u16 tutorialAttack = (u16)GetMonData(dedenne, MON_DATA_ATTACK, NULL);
+    u32 tutorialSeed = gf_get_seed();
+    CreateMon(dedenne, SPECIES_DEDENNE, 5, 32, FALSE, 0, 2 /* random OT, no shiny */, 0);
+    gf_srand(tutorialSeed);
+    SetMonData(dedenne, MON_DATA_ATTACK, &tutorialAttack);
 
     // move slot 1 is tackle
     u16 data = MOVE_TACKLE;
-    SetMonData(marill, MON_DATA_MOVE1, &data);
+    SetMonData(dedenne, MON_DATA_MOVE1, &data);
     data = GetMoveMaxPP(data, 0);
-    SetMonData(marill, MON_DATA_MOVE1PP, &data);
+    SetMonData(dedenne, MON_DATA_MOVE1PP, &data);
     data = 0;
-    SetMonData(marill, MON_DATA_MOVE1PPUP, &data);
+    SetMonData(dedenne, MON_DATA_MOVE1PPUP, &data);
 
     // move slot 2 is tail whip
     data = MOVE_TAIL_WHIP;
-    SetMonData(marill, MON_DATA_MOVE2, &data);
+    SetMonData(dedenne, MON_DATA_MOVE2, &data);
     data = GetMoveMaxPP(data, 0);
-    SetMonData(marill, MON_DATA_MOVE2PP, &data);
+    SetMonData(dedenne, MON_DATA_MOVE2PP, &data);
     data = 0;
-    SetMonData(marill, MON_DATA_MOVE2PPUP, &data);
+    SetMonData(dedenne, MON_DATA_MOVE2PPUP, &data);
 
     // move slot 3 and 4 none
     data = MOVE_NONE;
-    SetMonData(marill, MON_DATA_MOVE3, &data);
-    SetMonData(marill, MON_DATA_MOVE4, &data);
+    SetMonData(dedenne, MON_DATA_MOVE3, &data);
+    SetMonData(dedenne, MON_DATA_MOVE4, &data);
+    SetMonData(dedenne, MON_DATA_MOVE3PP, &data);
+    SetMonData(dedenne, MON_DATA_MOVE4PP, &data);
+    SetMonData(dedenne, MON_DATA_MOVE3PPUP, &data);
+    SetMonData(dedenne, MON_DATA_MOVE4PPUP, &data);
 
     void *encounter = Encounter_New(setup, BattleSetup_GetWildTransitionEffect(setup), BattleSetup_GetWildBattleMusic(setup), NULL);
 

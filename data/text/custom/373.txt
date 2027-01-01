@@ -1,0 +1,20 @@
+Lyra: {STRVAR_1 3, 0, 0}!\nYou can catch wild Pokémon\fwith Poké Balls.\rFollow me!\r
+Ethan: {STRVAR_1 3, 0, 0}!\nYou can catch wild Pokémon\fwith Poké Balls.\rFollow me!\r
+...Just like that!\r...\nHuh? Was I too fast?\rI’ll try again. Come this way!\r
+See? Just like that!\rIt’s better to lower your\ntarget’s HP more than I did,\for make it sleep or something.\rYou can try all kinds of things\nto see what works.\rHere are 25 Poké Balls. Good luck!\r
+See? Just like that!\rIt’s better to lower your\ntarget’s HP more than I did,\for make it sleep or something.\rYou can try all kinds of things\nto see what works.\rHere are 25 Poké Balls. Good luck!\r
+                      
+                      
+Lyra: See you!\r
+Ethan: See ya!\r
+I’m surveying the Pokémon here.\nEven familiar grass can surprise me!\rI saw a Lillipup just this morning.
+I jog here every morning.\nThe ledges are handy shortcuts!\rI can reach New Bark Town\nwithout running through tall grass.
+This is my Phanpy.\nWe like hiking the mountain trail.\rHead north to find Route 46.\nWatch your step on the slopes!
+I’m checking the Apricorn trees.\nThe trees here are worth a visit.\rTake an Apricorn Box with you\nand check the trees every day.
+I even pick Apricorns after dark.\nThe trees are close to the path.
+I pick Apricorns along this route.\nKurt in Azalea Town makes Balls\rfrom Apricorns. Isn’t that neat?
+Rt. 29\nWest to Cherrygrove City
+Rt. 29\nEast to New Bark Town
+Lyra: There you are!\r
+Ethan: There you are!\r
+Phanpy: Phaaan!
